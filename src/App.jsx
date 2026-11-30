@@ -1,6 +1,6 @@
 /* App — navigatsiya (hash), sozlamalarni qo'llash, portal karkasi: yon menyu, yuqori panel, breadcrumb, footer, pastki 4 tugma */
 
-const ROUTES = ["home", "tayyor", "make", "savol", "learn", "lessons", "recap", "roadmap", "profile"];
+const ROUTES = ["home", "tayyor", "make", "savol", "learn", "lessons", "recap", "profile"];
 const TAB_OF = { home: "home", tayyor: "tayyor", roadmap: "home", make: "make", savol: "make", learn: "learn", lessons: "learn", recap: "learn", profile: "profile" };
 const CRUMB = { tayyor: "Tayyorgarlik", make: "Multfilm yasash", savol: "Anonim savol", learn: "Darslar va kazuslar", lessons: "Video darslar", recap: "Takrorlash", roadmap: "Huquqlar yo'l xaritasi", profile: "Profil" };
 
@@ -52,7 +52,7 @@ function App() {
   };
   const tab = TAB_OF[route];
   const nav = [["home", "Bosh sahifa", "Bosh"], ["tayyor", "Tayyorgarlik", "Tayyorlik"], ["make", "Multfilm yasash", "Yasash"], ["learn", "Darslar va kazuslar", "Darslar"], ["profile", "Profil", "Profil"]];
-  const side = [["home", "Bosh sahifa"], ["tayyor", "Tayyorgarlik"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["roadmap", "Huquqlar yo'l xaritasi"], ["savol", "Anonim savol"], ["profile", "Profil"]];
+  const side = [["home", "Bosh sahifa"], ["tayyor", "Tayyorgarlik"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["savol", "Anonim savol"], ["profile", "Profil"]];
   const cyr = store.settings.alphabet === "cyr";
 
   return (
@@ -111,7 +111,6 @@ function App() {
               </nav>
             </div>
           )}
-          {route === "roadmap" && <RightsRoadmap />}
           {route === "home" && <HomePage go={go} />}
           {route === "tayyor" && <TayyorPage go={go} />}
           {tab === "make" && <MakePage initialMode={route === "savol" ? "savol" : undefined} />}
@@ -127,7 +126,7 @@ function App() {
             </div>
             <div>
               <h3>Bo'limlar</h3>
-              <a href="#tayyor">Tayyorgarlik</a><a href="#make">Multfilm yasash</a><a href="#learn">Darslar va kazuslar</a><a href="#roadmap">Huquqlar yo'l xaritasi</a>
+              <a href="#tayyor">Tayyorgarlik</a><a href="#make">Multfilm yasash</a><a href="#learn">Darslar va kazuslar</a>
             </div>
             <div>
               <h3>Manbalar</h3>

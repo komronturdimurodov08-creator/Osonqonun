@@ -7,12 +7,12 @@
 <title>TayyorMi?</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
 /* VOICE: iliq, hazilkash, lekin aniq — mahalla choyxonasidagi ustoz ohangi
    IDEA: Samarqand koshinli peshtoq ostidagi kichik kinoteatr — har qonun bitta multfilm
    PICTURE: multfilm sahnasi (pleyer) birinchi ekranning yuragi
-   COLOUR and TYPE: kamtar uslub — to'q ko'k #1f3b63, xira oltin #b8913f, neytral kulrang fon; Inter
+   COLOUR and TYPE: lojuvard ko'k #1f4e9c, firuza #14a3a8, za'faron #f2b134, anor qizil #c8323c; Nunito
    LAYOUT: mobil-birinchi, mobilda pastda 4 tugma, kompyuterda yuqorida menyu, kontent 1180px gacha */
 
 /* ================= Dizayn tokenlari ================= */
@@ -44,8 +44,8 @@
 /* ================= Asos ================= */
 *{box-sizing:border-box;min-width:0}
 html{font-size:var(--fs);scroll-padding-top:24px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
-h1,h2,h3,h4{font-family:"Inter",system-ui,sans-serif;line-height:1.15;margin:0 0 .4em;text-wrap:balance;letter-spacing:-.012em}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4{font-family:"Montserrat","Nunito",system-ui,sans-serif;line-height:1.15;margin:0 0 .4em;text-wrap:balance;letter-spacing:-.012em}
 h1{font-size:clamp(1.85rem,4.2vw,3rem);font-weight:900;letter-spacing:-.02em}
 h2{font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:900}
 h3{font-size:1.14rem;font-weight:800}h4{font-size:1rem;margin-top:1rem;font-weight:800}
@@ -69,11 +69,11 @@ button{-webkit-tap-highlight-color:transparent}
 .sidebar{position:sticky;top:16px;z-index:20;align-self:start;margin:16px 0 16px 16px;height:calc(100vh - 32px);overflow:auto;
   background:var(--blue);color:#fff;border-radius:22px;padding:24px 20px;display:flex;flex-direction:column;gap:.3rem;box-shadow:0 10px 30px rgba(11,95,217,.25);scrollbar-width:none}
 .sidebar::-webkit-scrollbar{display:none}
-.logo{display:flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-family:"Inter",sans-serif;font-size:1.45rem;font-weight:800;margin:0 0 clamp(.6rem,2.5vh,1.4rem) 6px}
+.logo{display:flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-family:"Montserrat","Nunito",sans-serif;font-size:1.45rem;font-weight:800;margin:0 0 clamp(.6rem,2.5vh,1.4rem) 6px}
 .logo b{color:#ffd36b;font-weight:800}
 .logo-mark{display:block;flex:none;border-radius:12px}
 .sidebar .logo-mark{width:48px;height:48px;box-shadow:0 0 0 2px rgba(255,255,255,.85),0 6px 16px rgba(4,30,90,.35)}
-.side-label{margin:.4rem 6px .2rem;font-family:"Inter",sans-serif;font-weight:800;font-size:1.05rem;color:#fff}
+.side-label{margin:.4rem 6px .2rem;font-family:"Montserrat",sans-serif;font-weight:800;font-size:1.05rem;color:#fff}
 .side-nav{display:flex;flex-direction:column}
 .side-nav a{display:flex;align-items:center;gap:.8rem;min-height:clamp(44px,6vh,54px);padding:.4rem 6px;color:#fff;text-decoration:none;font-weight:800;font-size:1rem;
   border-bottom:1px solid rgba(255,255,255,.18);transition:background var(--t),padding var(--t)}
@@ -81,23 +81,23 @@ button{-webkit-tap-highlight-color:transparent}
 .side-nav a:hover{background:rgba(255,255,255,.1);padding-left:12px}
 .side-nav a.on{background:#fff;color:var(--blue);border-radius:12px;border-bottom-color:transparent;padding-left:12px}.side-nav a.on svg{color:var(--blue)}
 .side-help{margin-top:auto;flex:none;background:rgba(255,255,255,.12);border-radius:16px;padding:1rem;display:flex;flex-direction:column;gap:.3rem;font-size:.88rem}
-.side-help b{font-family:"Inter",sans-serif;font-size:1rem}
+.side-help b{font-family:"Montserrat",sans-serif;font-size:1rem}
 .side-help a{align-self:flex-start;margin-top:.4rem;background:#fff;color:var(--blue);font-weight:800;text-decoration:none;padding:.45rem .9rem;border-radius:999px}
-.mob-logo{display:none;align-items:center;gap:.5rem;color:var(--ink);text-decoration:none;font-family:"Inter",sans-serif;font-weight:800;font-size:1.2rem}
+.mob-logo{display:none;align-items:center;gap:.5rem;color:var(--ink);text-decoration:none;font-family:"Montserrat",sans-serif;font-weight:800;font-size:1.2rem}
 .mob-logo b{color:var(--blue)}.mob-logo .logo-mark{width:38px;height:38px;border-radius:10px}
 .content{min-width:0;display:flex;flex-direction:column;position:relative;z-index:1}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:30px clamp(16px,3vw,48px) 6px}
-.portal-title{font-family:"Inter",sans-serif;text-transform:uppercase;font-size:1.02rem;line-height:1.45;letter-spacing:.02em;color:var(--muted);font-weight:500}
+.portal-title{font-family:"Montserrat",sans-serif;text-transform:uppercase;font-size:1.02rem;line-height:1.45;letter-spacing:.02em;color:var(--muted);font-weight:500}
 .top-actions{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
 .round-act{display:flex;align-items:center;gap:.6rem;border:0;background:transparent;cursor:pointer;padding:.2rem .4rem;border-radius:14px;color:var(--ink);text-align:left}
 .round-act:hover,.round-act.on{background:var(--soft)}
 .ra-ico{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font-style:normal;font-weight:900;font-size:.95rem;color:#fff;background:var(--blue)}
-.ra-txt{display:flex;flex-direction:column;line-height:1.15}.ra-txt b{color:var(--accent);font-family:"Inter",sans-serif;font-size:1.05rem}.ra-txt small{color:var(--accent);font-size:.86rem;font-weight:600}
+.ra-txt{display:flex;flex-direction:column;line-height:1.15}.ra-txt b{color:var(--accent);font-family:"Montserrat",sans-serif;font-size:1.05rem}.ra-txt small{color:var(--accent);font-size:.86rem;font-weight:600}
 .theme-switch{display:flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
 .theme-btn{display:grid;place-items:center;width:42px;height:42px;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;transition:background var(--t),color var(--t),transform var(--t)}
 .theme-btn:hover{color:var(--ink);transform:rotate(-12deg)}
 .theme-btn.on{background:var(--soft);color:var(--accent)}
-.glow-btn{display:inline-flex;align-items:center;gap:.6rem;min-height:56px;padding:.4rem 1.5rem .4rem .45rem;border-radius:999px;background:var(--blue);color:#fff;font-family:"Inter",sans-serif;font-weight:800;font-size:1.02rem;text-decoration:none;
+.glow-btn{display:inline-flex;align-items:center;gap:.6rem;min-height:56px;padding:.4rem 1.5rem .4rem .45rem;border-radius:999px;background:var(--blue);color:#fff;font-family:"Montserrat",sans-serif;font-weight:800;font-size:1.02rem;text-decoration:none;
   box-shadow:0 0 0 4px rgba(11,95,217,.18),0 10px 24px rgba(11,95,217,.35);transition:transform var(--t),box-shadow var(--t)}
 .glow-btn i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2)}
 .glow-btn:hover{transform:translateY(-2px);box-shadow:0 0 0 6px rgba(11,95,217,.2),0 14px 30px rgba(11,95,217,.4);color:#fff}
@@ -113,7 +113,7 @@ button{-webkit-tap-highlight-color:transparent}
 .foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:2rem}
 .site-foot h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
 .site-foot a{display:block;color:#e4ecfb;text-decoration:none;padding:.2rem 0}.site-foot a:hover{color:#fff;text-decoration:underline}
-.foot-logo{font-family:"Inter",sans-serif;font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:.4rem}.foot-logo b{color:var(--saf)}
+.foot-logo{font-family:"Montserrat",sans-serif;font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:.4rem}.foot-logo b{color:var(--saf)}
 .foot-note{font-size:.8rem;color:#a9bbdc;margin-top:.6rem}
 .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;grid-template-columns:repeat(5,minmax(0,1fr));
   background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
@@ -761,7 +761,7 @@ textarea:focus,input:focus,select:focus{border-color:var(--accent);outline:none;
 .tm-fc-top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem;align-items:center}
 .tm-fc-msg{font-size:clamp(1.02rem,1.6vw,1.2rem);font-weight:800;margin:.25rem 0 .3rem;line-height:1.4}
 .tm-days{display:grid;place-items:center;min-width:84px;padding:.6rem .8rem;border-radius:16px;background:var(--accent-soft);color:var(--accent);text-align:center}
-.tm-days b{font:900 2rem/1 "Inter",sans-serif}.tm-days span{font-size:.8rem;font-weight:800}
+.tm-days b{font:900 2rem/1 "Montserrat",sans-serif}.tm-days span{font-size:.8rem;font-weight:800}
 @media (max-width:640px){.tm-fc-top{grid-template-columns:auto minmax(0,1fr)}.tm-days{grid-column:1/-1;display:flex;gap:.4rem;justify-content:center}}
 .tm-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:var(--s4);align-items:start}
 @media (max-width:960px){.tm-grid{grid-template-columns:1fr}}
@@ -798,10 +798,10 @@ textarea:focus,input:focus,select:focus{border-color:var(--accent);outline:none;
 .pill.bad{background:var(--anor-soft);color:var(--anor-ink)}
 .tm-facts{display:flex;gap:.7rem;flex-wrap:wrap;margin:.3rem 0 .8rem}
 .tm-facts li{display:flex;flex-direction:column;align-items:center;min-width:90px;padding:.6rem .9rem;border-radius:14px;background:var(--soft)}
-.tm-facts b{font:900 1.6rem/1.1 "Inter",sans-serif;color:var(--accent)}.tm-facts span{font-size:.82rem;font-weight:800;color:var(--muted)}
+.tm-facts b{font:900 1.6rem/1.1 "Montserrat",sans-serif;color:var(--accent)}.tm-facts span{font-size:.82rem;font-weight:800;color:var(--muted)}
 .tm-trial-bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--card);padding:.4rem 0 .6rem;border-bottom:1px solid var(--line)}
 .tm-trial-bar b{display:block;font-size:1.1rem}
-.tm-timer{font:900 1.8rem/1 "Inter",sans-serif;font-variant-numeric:tabular-nums;color:var(--accent);padding:.35rem .8rem;border-radius:12px;background:var(--accent-soft)}
+.tm-timer{font:900 1.8rem/1 "Montserrat",sans-serif;font-variant-numeric:tabular-nums;color:var(--accent);padding:.35rem .8rem;border-radius:12px;background:var(--accent-soft)}
 .tm-timer.low{color:var(--anor-ink);background:var(--anor-soft)}
 .opt.picked{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 .opt.picked::before{background:var(--accent);color:#fff}
@@ -816,128 +816,8 @@ textarea:focus,input:focus,select:focus{border-color:var(--accent);outline:none;
 .tm-sum-txt b{font-size:1.08rem}
 .hc .tm-chip,.hc .dot{outline:2px solid #000}
 
-/* ================= Kamtar dizayn (TayyorMi?) =================
-   Bitta asosiy rang (to'q ko'k), neytral fon, oq kartalar, yupqa chiziqlar.
-   Gradient, porlash, suzuvchi belgilar va rang-barang plitkalar o'chirilgan. */
-:root{
-  --lapis:#1f3b63;--lapis-d:#172d4d;--blue:#1f3b63;--navy:#18263b;--tq:#3e7c74;--saf:#b8913f;--anor:#b4454b;
-  --bg:light-dark(#f5f6f8,#11161f);--card:light-dark(#ffffff,#19202b);--card-2:light-dark(#fafbfc,#1c2430);
-  --ink:light-dark(#1d2533,#e8ecf2);--muted:light-dark(#5d6878,#9aa5b5);
-  --line:light-dark(#e3e6eb,#2a3341);--line-2:light-dark(#d2d7df,#364152);--soft:light-dark(#f0f2f5,#202835);
-  --accent:light-dark(#1f3b63,#9db7da);--accent-soft:light-dark(#eaeef4,#233149);
-  --tq-ink:light-dark(#2f6159,#8fcac0);--tq-soft:light-dark(#e9f2f0,#1b2c2a);
-  --saf-soft:light-dark(#f6f0e3,#2c2618);--saf-ink:light-dark(#6e5420,#e0c68b);
-  --anor-soft:light-dark(#f8eaeb,#2f1c1f);--anor-ink:light-dark(#8c2f35,#f0aeb2);
-  --ok:light-dark(#2f7a4f,#5fbf88);--ok-soft:light-dark(#e8f3ec,#18291f);--ok-ink:light-dark(#1f5236,#a9dfc0);
-  --sh-c:light-dark(rgba(16,24,40,.05),rgba(0,0,0,.3));--sh-c2:light-dark(rgba(16,24,40,.08),rgba(0,0,0,.4));
-  --sh-1:0 1px 2px var(--sh-c);--sh-2:0 1px 3px var(--sh-c),0 2px 8px -2px var(--sh-c2);--sh-3:0 4px 14px -4px var(--sh-c2);
-  --r-sm:8px;--r:10px;--r-lg:12px;--r-xl:14px}
-body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
-h1,h2,h3,h4{font-weight:700;letter-spacing:-.01em}
-h1{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700}h2{font-size:clamp(1.3rem,2.2vw,1.6rem);font-weight:700}h3{font-weight:650}
-.eyebrow{font-weight:700;letter-spacing:.06em;color:var(--muted)}
-
-/* Karkas */
-.law-bg{display:none}
-.sidebar{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:none;padding:20px 14px}
-:root[data-theme=dark] .sidebar{background:var(--card)}
-.logo{color:var(--ink);font-size:1.3rem;font-weight:700}
-.logo b,.mob-logo b,.foot-logo b{color:var(--saf);font-weight:700}
-.sidebar .logo-mark{box-shadow:none;width:42px;height:42px}
-.side-label{color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.side-nav{gap:2px}
-.side-nav a{color:var(--ink);font-weight:500;font-size:.95rem;border-bottom:0;border-radius:8px;padding:.35rem 10px;min-height:42px}
-.side-nav a svg{color:var(--muted);width:20px;height:20px}
-.side-nav a:hover{background:var(--soft);padding-left:10px}
-.side-nav a.on,:root[data-theme=dark] .side-nav a.on{background:var(--accent-soft);color:var(--accent);font-weight:600;padding-left:10px;border-radius:8px}
-.side-nav a.on svg{color:var(--accent)}
-.side-help{background:var(--soft);color:var(--ink);border-radius:10px}
-.side-help span{color:var(--muted)}
-.side-help a{background:var(--card);color:var(--accent);border:1px solid var(--line-2);border-radius:8px;font-weight:600}
-.topbar{padding-top:22px}
-.portal-title{font-size:.8rem;font-weight:600;letter-spacing:.06em}
-.round-act{border-radius:10px}
-.ra-ico{width:38px;height:38px;background:var(--soft);color:var(--accent);font-weight:700;font-size:.82rem;border:1px solid var(--line)}
-.ra-txt b{color:var(--ink);font-size:.92rem;font-weight:600}.ra-txt small{color:var(--muted);font-weight:500}
-.theme-switch{padding:3px}.theme-btn{width:36px;height:36px}.theme-btn svg{width:20px;height:20px}.theme-btn:hover{transform:none}
-.glow-btn{min-height:44px;padding:.35rem 1.1rem .35rem .5rem;border-radius:10px;font-size:.95rem;font-weight:600;box-shadow:none}
-.glow-btn:hover{transform:none;box-shadow:none;background:var(--lapis-d)}
-.glow-btn i{width:30px;height:30px;background:rgba(255,255,255,.14)}
-.glow-btn i svg{width:16px;height:16px}
-.back-btn{box-shadow:none;border-width:1px;font-weight:600;border-radius:8px}
-.back-btn:hover{transform:none}
-.crumbs{font-weight:500}
-.site-foot{background:var(--navy);border-radius:12px;color:#b9c3d1}
-.site-foot a{color:#dbe2ec}.foot-note{color:#93a0b3}
-.foot-logo{font-weight:700}
-
-/* Elementlar */
-.btn{border-radius:8px;font-weight:600;box-shadow:none}
-.btn:hover{box-shadow:none}
-.btn:active{transform:none}
-.btn.ghost{box-shadow:inset 0 0 0 1px var(--line-2)}
-.btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--accent)}
-.btn.big{border-radius:10px;font-size:1rem}
-.pill{border-radius:6px;font-weight:600}
-.pill.hot{background:var(--saf-soft);color:var(--saf-ink)}
-.panel{border-radius:12px;box-shadow:var(--sh-1)}
-.seg{border-radius:10px;padding:3px}
-.seg button{border-radius:8px;font-weight:600;min-height:38px}
-.seg button.on{box-shadow:var(--sh-1)}
-.opt{border-width:1px;border-radius:10px;font-weight:500}
-.opt::before{border-radius:6px;font-weight:700}
-.opt:hover:not(:disabled){transform:none;box-shadow:none}
-.opt.wrong{animation:none}
-.q{font-weight:600}
-.meter{height:8px}
-.meter i{background:var(--accent)}
-.ring{background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--soft) 0)}
-.ready-pct{font-weight:700}
-.overall{font-weight:600}
-.link{font-weight:600;text-decoration-thickness:1px}
-.note{border-radius:8px}
-
-/* Bosh sahifa */
-.welcome,:root[data-theme=dark] .welcome{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh-1)}
-.welcome::before,.welcome::after{display:none}
-.welcome h1{color:var(--ink);font-size:clamp(1.5rem,2.6vw,2rem);font-weight:700}
-.search,:root[data-theme=dark] .search{background:var(--card-2);border:1px solid var(--line-2);box-shadow:none;border-radius:10px}
-.search:focus-within{box-shadow:0 0 0 3px var(--accent-soft);border-color:var(--accent)}
-.search input,:root[data-theme=dark] .search input{color:var(--ink)}
-.search svg{color:var(--muted)}
-.search-go{border-radius:8px;font-weight:600;min-height:42px}
-.topics{grid-auto-columns:minmax(130px,1fr);gap:10px}
-.topic,.t-a,.t-b,.t-c,.t-d,.t-g,.t-h{background:var(--card-2);border:1px solid var(--line);color:var(--ink);min-height:118px;border-radius:10px;font-weight:600;font-size:.9rem;justify-content:flex-end}
-.topic::after{display:none}
-.topic span{text-shadow:none}
-.topic-ico{left:14px;top:14px;width:40px;stroke:var(--accent);stroke-width:3;animation:none!important}
-.topic-ico circle{fill:var(--accent)}
-.topic:hover{transform:none;box-shadow:none;border-color:var(--accent);background:var(--accent-soft)}
-.weekly{border-radius:12px;box-shadow:var(--sh-1)}
-.feat,.feat.c1,.feat.c2,.feat.c3,.feat.c4{--c:var(--accent);border-radius:12px;min-height:130px}
-.feat::before{display:none}
-.feat:hover{transform:none;box-shadow:var(--sh-2);border-color:var(--line-2)}
-.feat-ic{border-radius:8px;background:var(--accent-soft);color:var(--accent);width:40px;height:40px}
-.feat b{font-weight:600}
-.feat .go{font-weight:600}
-.ask-strip{background:var(--card)}
-.ask-ic{border-radius:8px;color:var(--accent);box-shadow:none;border:1px solid var(--line);font-weight:700}
-
-/* TayyorMi? */
-.tm-forecast,.tm-summary{border-left:3px solid var(--accent)}
-.tm-forecast.is-ready{border-left-color:var(--ok)}
-.tm-fc-msg{font-weight:600}
-.tm-days{border-radius:10px}
-.tm-days b,.tm-facts b,.tm-timer{font-weight:700}
-.tm-chip{border-radius:8px;font-weight:700;width:30px;height:30px}
-.tm-kind{border-radius:8px;font-weight:700}
-.tm-facts li{border-radius:10px}
-.tm-timer{border-radius:8px}
-.tm-q{color:var(--saf)}
-@media (max-width:520px){.tm-summary{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.8rem}.tm-summary .ring{width:58px;height:58px}.tm-summary .ring::before{width:46px;height:46px}.tm-summary .ready-pct{font-size:1rem}.tm-summary .btn{grid-column:1/-1}}
-
 /* Sahna: kamera, personaj joylari, kirish, gap pufakchasi, ekrandagi matn, subtitr (SceneRenderer.jsx) */
-.scene{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden;font-family:Nunito,system-ui,sans-serif}
 
 /* ---- kamera ---- */
 .cam{position:absolute;inset:0;transform-origin:50% 86%;transition:transform .85s cubic-bezier(.45,.05,.25,1);will-change:transform}
@@ -19820,7 +19700,7 @@ const LawBackground = React.memo(function LawBackground2() {
   )));
 });
 function LogoMark({ size = 48 }) {
-  return /* @__PURE__ */ React.createElement("svg", { className: "logo-mark", viewBox: "0 0 48 48", width: size, height: size, "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("defs", null, /* @__PURE__ */ React.createElement("linearGradient", { id: "lm-g", x1: "0", y1: "0", x2: "1", y2: "1" }, /* @__PURE__ */ React.createElement("stop", { offset: "0", stopColor: "#1a6ff0" }), /* @__PURE__ */ React.createElement("stop", { offset: "1", stopColor: "#12b5a8" }))), /* @__PURE__ */ React.createElement("rect", { width: "48", height: "48", rx: "10", fill: "#1f3b63" }), /* @__PURE__ */ React.createElement("g", { fill: "none", stroke: "#fff", strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M24 9v20M15 13l9-2 9 2" }), /* @__PURE__ */ React.createElement("path", { d: "M15 13l-4 9h8zM33 13l-4 9h8z", fill: "rgba(255,255,255,.18)" }), /* @__PURE__ */ React.createElement("path", { d: "M24 33c-3-2.5-8-3-12-2v6c4-1 9-.5 12 2 3-2.5 8-3 12-2v-6c-4-1-9-.5-12 2z", fill: "#c9a55a", stroke: "#c9a55a" })), /* @__PURE__ */ React.createElement("circle", { cx: "24", cy: "9", r: "2", fill: "#c9a55a" }));
+  return /* @__PURE__ */ React.createElement("svg", { className: "logo-mark", viewBox: "0 0 48 48", width: size, height: size, "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("defs", null, /* @__PURE__ */ React.createElement("linearGradient", { id: "lm-g", x1: "0", y1: "0", x2: "1", y2: "1" }, /* @__PURE__ */ React.createElement("stop", { offset: "0", stopColor: "#1a6ff0" }), /* @__PURE__ */ React.createElement("stop", { offset: "1", stopColor: "#12b5a8" }))), /* @__PURE__ */ React.createElement("rect", { width: "48", height: "48", rx: "12", fill: "url(#lm-g)" }), /* @__PURE__ */ React.createElement("g", { fill: "none", stroke: "#fff", strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M24 9v20M15 13l9-2 9 2" }), /* @__PURE__ */ React.createElement("path", { d: "M15 13l-4 9h8zM33 13l-4 9h8z", fill: "rgba(255,255,255,.18)" }), /* @__PURE__ */ React.createElement("path", { d: "M24 33c-3-2.5-8-3-12-2v6c4-1 9-.5 12 2 3-2.5 8-3 12-2v-6c-4-1-9-.5-12 2z", fill: "#ffd36b", stroke: "#ffd36b" })), /* @__PURE__ */ React.createElement("circle", { cx: "24", cy: "9", r: "2", fill: "#ffd36b" }));
 }
 
 /* ---- lib/scriptTools.js ---- */
@@ -22094,14 +21974,12 @@ function FeatIcon({ name }) {
     make: "M4 5h12a2 2 0 0 1 2 2v1.5l3-2v11l-3-2V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm4 3v8l6-4z",
     lessons: "M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17l7 4 7-4v-3.8L12 17z",
     cases: "M12 2 3 6v2h18V6zM5 10v7h3v-7zm5.5 0v7h3v-7zM16 10v7h3v-7zM3 19v3h18v-3z",
-    road: "M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"
+    tayyor: "M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.2 14.6-4.3-4.3 1.6-1.6 2.7 2.7 5.6-5.6 1.6 1.6z"
   }[name];
   return /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d, fill: "currentColor" }));
 }
 const HOME_TOPICS = [
-  { label: "Mehnat huquqi", icon: "gavel", tone: "a", to: "lessons" },
   { label: "Kazuslarni yechish", icon: "court", tone: "b", to: "learn" },
-  { label: "Yoshingizga mos huquqlar", icon: "scales", tone: "c", to: "roadmap" },
   { label: "Hujjatni tushunish", icon: "scroll", tone: "d", to: "make" },
   { label: "Anonim savol", icon: "section", tone: "g", to: "make", mode: "savol" },
   { label: "Nazoratga tayyorlik", icon: "pen", tone: "h", to: "tayyor" }
@@ -22112,7 +21990,7 @@ function HomePage({ go }) {
     ["c1", "make", "Multfilm yasash", "Matn, rasm yoki lex.uz \u2014 AI ssenariy yozadi", () => go("make")],
     ["c2", "lessons", "Video darslar", LESSONS.length + " ta dars \xB7 test va takrorlash", () => go("lessons")],
     ["c3", "cases", "Kazuslar", CASES.length + " ta kazus \xB7 5 bosqichli yechim", () => go("learn")],
-    ["c4", "road", "Yo'l xaritasi", "Yoshingizga qarab qaysi huquqlar ochiladi", () => go("roadmap")]
+    ["c4", "tayyor", "Tayyorgarlik", "Prognoz, kunlik reja va sinov nazorati", () => go("tayyor")]
   ];
   const [q, setQ] = useState("");
   const ask = (e) => {
@@ -22522,7 +22400,7 @@ function ProfilePage() {
 }
 
 /* ---- App.jsx ---- */
-const ROUTES = ["home", "tayyor", "make", "savol", "learn", "lessons", "recap", "roadmap", "profile"];
+const ROUTES = ["home", "tayyor", "make", "savol", "learn", "lessons", "recap", "profile"];
 const TAB_OF = { home: "home", tayyor: "tayyor", roadmap: "home", make: "make", savol: "make", learn: "learn", lessons: "learn", recap: "learn", profile: "profile" };
 const CRUMB = { tayyor: "Tayyorgarlik", make: "Multfilm yasash", savol: "Anonim savol", learn: "Darslar va kazuslar", lessons: "Video darslar", recap: "Takrorlash", roadmap: "Huquqlar yo'l xaritasi", profile: "Profil" };
 function NavIcon({ name }) {
@@ -22588,9 +22466,9 @@ function App() {
   };
   const tab = TAB_OF[route];
   const nav = [["home", "Bosh sahifa", "Bosh"], ["tayyor", "Tayyorgarlik", "Tayyorlik"], ["make", "Multfilm yasash", "Yasash"], ["learn", "Darslar va kazuslar", "Darslar"], ["profile", "Profil", "Profil"]];
-  const side = [["home", "Bosh sahifa"], ["tayyor", "Tayyorgarlik"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["roadmap", "Huquqlar yo'l xaritasi"], ["savol", "Anonim savol"], ["profile", "Profil"]];
+  const side = [["home", "Bosh sahifa"], ["tayyor", "Tayyorgarlik"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["savol", "Anonim savol"], ["profile", "Profil"]];
   const cyr = store.settings.alphabet === "cyr";
-  return /* @__PURE__ */ React.createElement("div", { className: "app" }, /* @__PURE__ */ React.createElement(LawBackground, null), /* @__PURE__ */ React.createElement("aside", { className: "sidebar", "aria-label": "Bo'limlar" }, /* @__PURE__ */ React.createElement("a", { className: "logo", href: "#home", "aria-label": "TayyorMi? bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, null), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?"))), /* @__PURE__ */ React.createElement("p", { className: "side-label" }, "Xizmatlar"), /* @__PURE__ */ React.createElement("nav", { className: "side-nav" }, side.map(([k, label]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(route === k && "on"), "aria-current": route === k ? "page" : void 0 }, /* @__PURE__ */ React.createElement(NavIcon, { name: k }), /* @__PURE__ */ React.createElement("span", null, label)))), /* @__PURE__ */ React.createElement("div", { className: "side-help" }, /* @__PURE__ */ React.createElement("b", null, "Yordam kerakmi?"), /* @__PURE__ */ React.createElement("span", null, "Savolingizni anonim yozing \u2014 javob multfilm bo'lib keladi."), /* @__PURE__ */ React.createElement("a", { href: "#savol" }, "Savol berish"))), /* @__PURE__ */ React.createElement("div", { className: "content" }, /* @__PURE__ */ React.createElement("header", { className: "topbar" }, /* @__PURE__ */ React.createElement("a", { className: "mob-logo", href: "#home", "aria-label": "TayyorMi? bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, { size: 38 }), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?"))), /* @__PURE__ */ React.createElement("div", { className: "portal-title" }, "Kursantlar uchun nazoratga tayyorgarlik", /* @__PURE__ */ React.createElement("br", null), "va huquqiy video-ta'lim platformasi"), /* @__PURE__ */ React.createElement("div", { className: "top-actions" }, /* @__PURE__ */ React.createElement("button", { className: "round-act", onClick: () => setSetting("alphabet", cyr ? "lat" : "cyr"), "aria-label": "Alifboni almashtirish", title: "Alifboni almashtirish" }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico notr", "aria-hidden": "true" }, cyr ? "\u041A\u0438\u0440" : "Lot"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Alifbo"), /* @__PURE__ */ React.createElement("small", { className: "notr" }, cyr ? "\u041A\u0438\u0440\u0438\u043B\u043B \u2192 Lotin" : "Lotin \u2192 \u041A\u0438\u0440\u0438\u043B\u043B"))), /* @__PURE__ */ React.createElement("button", { className: cx("round-act", store.settings.bigFont && "on"), onClick: () => setSetting("bigFont", !store.settings.bigFont), "aria-pressed": !!store.settings.bigFont }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico", "aria-hidden": "true" }, "A+"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Shrift"), /* @__PURE__ */ React.createElement("small", null, "Kattaroq matn"))), /* @__PURE__ */ React.createElement("div", { className: "theme-switch", role: "group", "aria-label": "Rejim" }, /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "dark" && "on"), onClick: () => setSetting("theme", "dark"), "aria-pressed": theme === "dark", "aria-label": "Tungi rejim", title: "Tungi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinejoin: "round" }))), /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "light" && "on"), onClick: () => setSetting("theme", "light"), "aria-pressed": theme === "light", "aria-label": "Kunduzgi rejim", title: "Kunduzgi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "4.5", fill: "none", stroke: "currentColor", strokeWidth: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round" })))), /* @__PURE__ */ React.createElement("a", { className: "glow-btn", href: "#make" }, /* @__PURE__ */ React.createElement("i", { "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20" }, /* @__PURE__ */ React.createElement("path", { d: "M8 5v14l11-7z", fill: "currentColor" }))), "Multfilm yasash"))), /* @__PURE__ */ React.createElement("main", { className: "main" }, route !== "home" && /* @__PURE__ */ React.createElement("div", { className: "page-nav" }, /* @__PURE__ */ React.createElement("button", { className: "back-btn", onClick: back }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M15 5 8 12l7 7", fill: "none", stroke: "currentColor", strokeWidth: "2.4", strokeLinecap: "round", strokeLinejoin: "round" })), "Orqaga"), /* @__PURE__ */ React.createElement("nav", { className: "crumbs", "aria-label": "Siz shu yerdasiz" }, /* @__PURE__ */ React.createElement("a", { href: "#home" }, "Bosh sahifa"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/"), (route === "recap" || route === "lessons") && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/")), /* @__PURE__ */ React.createElement("span", { "aria-current": "page" }, CRUMB[route]))), route === "roadmap" && /* @__PURE__ */ React.createElement(RightsRoadmap, null), route === "home" && /* @__PURE__ */ React.createElement(HomePage, { go }), route === "tayyor" && /* @__PURE__ */ React.createElement(TayyorPage, { go }), tab === "make" && /* @__PURE__ */ React.createElement(MakePage, { initialMode: route === "savol" ? "savol" : void 0 }), tab === "learn" && /* @__PURE__ */ React.createElement(LearnPage, { sub: route, go }), route === "profile" && /* @__PURE__ */ React.createElement(ProfilePage, null)), /* @__PURE__ */ React.createElement("footer", { className: "site-foot" }, /* @__PURE__ */ React.createElement("div", { className: "foot-grid" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "foot-logo notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?")), /* @__PURE__ */ React.createElement("p", null, "Kursantlar uchun nazoratga tayyorgarlik platformasi: test, kazus, prognoz va xatolar daftari. Video darslar \xABOsonQonun\xBB moduli asosida. Ta'lim hakatoni.")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Bo'limlar"), /* @__PURE__ */ React.createElement("a", { href: "#tayyor" }, "Tayyorgarlik"), /* @__PURE__ */ React.createElement("a", { href: "#make" }, "Multfilm yasash"), /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar"), /* @__PURE__ */ React.createElement("a", { href: "#roadmap" }, "Huquqlar yo'l xaritasi")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Manbalar"), /* @__PURE__ */ React.createElement("a", { href: "https://lex.uz", target: "_blank", rel: "noopener" }, "lex.uz \u2014 qonun hujjatlari bazasi"), /* @__PURE__ */ React.createElement("p", { className: "foot-note" }, "Videolar ta'limiy maqsadda tayyorlangan va yuridik maslahat hisoblanmaydi. Bu platforma davlat organining rasmiy sayti emas."))))), /* @__PURE__ */ React.createElement("nav", { className: "bottom-nav", "aria-label": "Asosiy menyu" }, nav.map(([k, label, short]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(tab === k && "on"), "aria-current": tab === k ? "page" : void 0, "aria-label": label }, /* @__PURE__ */ React.createElement("span", { className: "ni" }, /* @__PURE__ */ React.createElement(NavIcon, { name: k })), /* @__PURE__ */ React.createElement("span", null, short)))));
+  return /* @__PURE__ */ React.createElement("div", { className: "app" }, /* @__PURE__ */ React.createElement(LawBackground, null), /* @__PURE__ */ React.createElement("aside", { className: "sidebar", "aria-label": "Bo'limlar" }, /* @__PURE__ */ React.createElement("a", { className: "logo", href: "#home", "aria-label": "TayyorMi? bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, null), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?"))), /* @__PURE__ */ React.createElement("p", { className: "side-label" }, "Xizmatlar"), /* @__PURE__ */ React.createElement("nav", { className: "side-nav" }, side.map(([k, label]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(route === k && "on"), "aria-current": route === k ? "page" : void 0 }, /* @__PURE__ */ React.createElement(NavIcon, { name: k }), /* @__PURE__ */ React.createElement("span", null, label)))), /* @__PURE__ */ React.createElement("div", { className: "side-help" }, /* @__PURE__ */ React.createElement("b", null, "Yordam kerakmi?"), /* @__PURE__ */ React.createElement("span", null, "Savolingizni anonim yozing \u2014 javob multfilm bo'lib keladi."), /* @__PURE__ */ React.createElement("a", { href: "#savol" }, "Savol berish"))), /* @__PURE__ */ React.createElement("div", { className: "content" }, /* @__PURE__ */ React.createElement("header", { className: "topbar" }, /* @__PURE__ */ React.createElement("a", { className: "mob-logo", href: "#home", "aria-label": "TayyorMi? bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, { size: 38 }), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?"))), /* @__PURE__ */ React.createElement("div", { className: "portal-title" }, "Kursantlar uchun nazoratga tayyorgarlik", /* @__PURE__ */ React.createElement("br", null), "va huquqiy video-ta'lim platformasi"), /* @__PURE__ */ React.createElement("div", { className: "top-actions" }, /* @__PURE__ */ React.createElement("button", { className: "round-act", onClick: () => setSetting("alphabet", cyr ? "lat" : "cyr"), "aria-label": "Alifboni almashtirish", title: "Alifboni almashtirish" }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico notr", "aria-hidden": "true" }, cyr ? "\u041A\u0438\u0440" : "Lot"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Alifbo"), /* @__PURE__ */ React.createElement("small", { className: "notr" }, cyr ? "\u041A\u0438\u0440\u0438\u043B\u043B \u2192 Lotin" : "Lotin \u2192 \u041A\u0438\u0440\u0438\u043B\u043B"))), /* @__PURE__ */ React.createElement("button", { className: cx("round-act", store.settings.bigFont && "on"), onClick: () => setSetting("bigFont", !store.settings.bigFont), "aria-pressed": !!store.settings.bigFont }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico", "aria-hidden": "true" }, "A+"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Shrift"), /* @__PURE__ */ React.createElement("small", null, "Kattaroq matn"))), /* @__PURE__ */ React.createElement("div", { className: "theme-switch", role: "group", "aria-label": "Rejim" }, /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "dark" && "on"), onClick: () => setSetting("theme", "dark"), "aria-pressed": theme === "dark", "aria-label": "Tungi rejim", title: "Tungi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinejoin: "round" }))), /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "light" && "on"), onClick: () => setSetting("theme", "light"), "aria-pressed": theme === "light", "aria-label": "Kunduzgi rejim", title: "Kunduzgi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "4.5", fill: "none", stroke: "currentColor", strokeWidth: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round" })))), /* @__PURE__ */ React.createElement("a", { className: "glow-btn", href: "#make" }, /* @__PURE__ */ React.createElement("i", { "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20" }, /* @__PURE__ */ React.createElement("path", { d: "M8 5v14l11-7z", fill: "currentColor" }))), "Multfilm yasash"))), /* @__PURE__ */ React.createElement("main", { className: "main" }, route !== "home" && /* @__PURE__ */ React.createElement("div", { className: "page-nav" }, /* @__PURE__ */ React.createElement("button", { className: "back-btn", onClick: back }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M15 5 8 12l7 7", fill: "none", stroke: "currentColor", strokeWidth: "2.4", strokeLinecap: "round", strokeLinejoin: "round" })), "Orqaga"), /* @__PURE__ */ React.createElement("nav", { className: "crumbs", "aria-label": "Siz shu yerdasiz" }, /* @__PURE__ */ React.createElement("a", { href: "#home" }, "Bosh sahifa"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/"), (route === "recap" || route === "lessons") && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/")), /* @__PURE__ */ React.createElement("span", { "aria-current": "page" }, CRUMB[route]))), route === "home" && /* @__PURE__ */ React.createElement(HomePage, { go }), route === "tayyor" && /* @__PURE__ */ React.createElement(TayyorPage, { go }), tab === "make" && /* @__PURE__ */ React.createElement(MakePage, { initialMode: route === "savol" ? "savol" : void 0 }), tab === "learn" && /* @__PURE__ */ React.createElement(LearnPage, { sub: route, go }), route === "profile" && /* @__PURE__ */ React.createElement(ProfilePage, null)), /* @__PURE__ */ React.createElement("footer", { className: "site-foot" }, /* @__PURE__ */ React.createElement("div", { className: "foot-grid" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "foot-logo notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?")), /* @__PURE__ */ React.createElement("p", null, "Kursantlar uchun nazoratga tayyorgarlik platformasi: test, kazus, prognoz va xatolar daftari. Video darslar \xABOsonQonun\xBB moduli asosida. Ta'lim hakatoni.")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Bo'limlar"), /* @__PURE__ */ React.createElement("a", { href: "#tayyor" }, "Tayyorgarlik"), /* @__PURE__ */ React.createElement("a", { href: "#make" }, "Multfilm yasash"), /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Manbalar"), /* @__PURE__ */ React.createElement("a", { href: "https://lex.uz", target: "_blank", rel: "noopener" }, "lex.uz \u2014 qonun hujjatlari bazasi"), /* @__PURE__ */ React.createElement("p", { className: "foot-note" }, "Videolar ta'limiy maqsadda tayyorlangan va yuridik maslahat hisoblanmaydi. Bu platforma davlat organining rasmiy sayti emas."))))), /* @__PURE__ */ React.createElement("nav", { className: "bottom-nav", "aria-label": "Asosiy menyu" }, nav.map(([k, label, short]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(tab === k && "on"), "aria-current": tab === k ? "page" : void 0, "aria-label": label }, /* @__PURE__ */ React.createElement("span", { className: "ni" }, /* @__PURE__ */ React.createElement(NavIcon, { name: k })), /* @__PURE__ */ React.createElement("span", null, short)))));
 }
 ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
 

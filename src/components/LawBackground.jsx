@@ -34,13 +34,13 @@ function LogoMark({ size = 48 }) {
   return (
     <svg className="logo-mark" viewBox="0 0 48 48" width={size} height={size} aria-hidden="true">
       <defs><linearGradient id="lm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#1a6ff0" /><stop offset="1" stopColor="#12b5a8" /></linearGradient></defs>
-      <rect width="48" height="48" rx="10" fill="#1f3b63" />
+      <rect width="48" height="48" rx="12" fill="url(#lm-g)" />
       <g fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M24 9v20M15 13l9-2 9 2" />
         <path d="M15 13l-4 9h8zM33 13l-4 9h8z" fill="rgba(255,255,255,.18)" />
-        <path d="M24 33c-3-2.5-8-3-12-2v6c4-1 9-.5 12 2 3-2.5 8-3 12-2v-6c-4-1-9-.5-12 2z" fill="#c9a55a" stroke="#c9a55a" />
+        <path d="M24 33c-3-2.5-8-3-12-2v6c4-1 9-.5 12 2 3-2.5 8-3 12-2v-6c-4-1-9-.5-12 2z" fill="#ffd36b" stroke="#ffd36b" />
       </g>
-      <circle cx="24" cy="9" r="2" fill="#c9a55a" />
+      <circle cx="24" cy="9" r="2" fill="#ffd36b" />
     </svg>
   );
 }

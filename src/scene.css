@@ -1,5 +1,5 @@
 /* Sahna: kamera, personaj joylari, kirish, gap pufakchasi, ekrandagi matn, subtitr (SceneRenderer.jsx) */
-.scene{position:absolute;inset:0;overflow:hidden;font-family:"Inter",system-ui,sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden;font-family:Nunito,system-ui,sans-serif}
 
 /* ---- kamera ---- */
 .cam{position:absolute;inset:0;transform-origin:50% 86%;transition:transform .85s cubic-bezier(.45,.05,.25,1);will-change:transform}

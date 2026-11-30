@@ -5,15 +5,13 @@ function FeatIcon({ name }) {
     make: "M4 5h12a2 2 0 0 1 2 2v1.5l3-2v11l-3-2V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm4 3v8l6-4z",
     lessons: "M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17l7 4 7-4v-3.8L12 17z",
     cases: "M12 2 3 6v2h18V6zM5 10v7h3v-7zm5.5 0v7h3v-7zM16 10v7h3v-7zM3 19v3h18v-3z",
-    road: "M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"
+    tayyor: "M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.2 14.6-4.3-4.3 1.6-1.6 2.7 2.7 5.6-5.6 1.6 1.6z"
   }[name];
   return <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d={d} fill="currentColor" /></svg>;
 }
 
 const HOME_TOPICS = [
-  { label: "Mehnat huquqi", icon: "gavel", tone: "a", to: "lessons" },
   { label: "Kazuslarni yechish", icon: "court", tone: "b", to: "learn" },
-  { label: "Yoshingizga mos huquqlar", icon: "scales", tone: "c", to: "roadmap" },
   { label: "Hujjatni tushunish", icon: "scroll", tone: "d", to: "make" },
   { label: "Anonim savol", icon: "section", tone: "g", to: "make", mode: "savol" },
   { label: "Nazoratga tayyorlik", icon: "pen", tone: "h", to: "tayyor" }
@@ -25,7 +23,7 @@ function HomePage({ go }) {
     ["c1", "make", "Multfilm yasash", "Matn, rasm yoki lex.uz — AI ssenariy yozadi", () => go("make")],
     ["c2", "lessons", "Video darslar", LESSONS.length + " ta dars · test va takrorlash", () => go("lessons")],
     ["c3", "cases", "Kazuslar", CASES.length + " ta kazus · 5 bosqichli yechim", () => go("learn")],
-    ["c4", "road", "Yo'l xaritasi", "Yoshingizga qarab qaysi huquqlar ochiladi", () => go("roadmap")]
+    ["c4", "tayyor", "Tayyorgarlik", "Prognoz, kunlik reja va sinov nazorati", () => go("tayyor")]
   ];
   const [q, setQ] = useState("");
   const ask = (e) => {
