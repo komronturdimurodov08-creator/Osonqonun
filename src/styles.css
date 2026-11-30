@@ -804,3 +804,64 @@ textarea:focus,input:focus,select:focus{border-color:var(--accent);outline:none;
 .tm-sum-txt{flex:1 1 260px;display:flex;flex-direction:column;gap:.15rem}
 .tm-sum-txt b{font-size:1.08rem}
 .hc .tm-chip,.hc .dot{outline:2px solid #000}
+
+/* ================= Kirish sahifasi ================= */
+.lp{--lp-bg:light-dark(#faf6f0,#121620);--lp-dot:light-dark(#e6ddd0,#262c39);--lp-ink:light-dark(#1b1b1f,#f2f3f7);--lp-mut:light-dark(#4d4f58,#aab1c0);
+  --lp-or:#f2641c;--lp-or-d:#c34a0c;--lp-blue:#1a62e0;--lp-card:light-dark(#ffffff,#1a1f2b);--lp-line:light-dark(#ece4d8,#2b3240);
+  min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;color:var(--lp-ink);
+  background:radial-gradient(60% 40% at 50% 100%,light-dark(rgba(255,176,120,.28),rgba(242,100,28,.12)),transparent 70%) no-repeat,
+    radial-gradient(var(--lp-dot) 1.1px,transparent 1.3px) 0 0/22px 22px,var(--lp-bg);
+  font-family:"Nunito",system-ui,sans-serif}
+.lp-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1360px;width:100%;margin:0 auto;padding:22px clamp(16px,4vw,48px)}
+.lp-logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--lp-ink);font:800 1.55rem/1 "Montserrat",sans-serif;letter-spacing:-.02em}
+.lp-logo b{color:var(--lp-or);font-weight:800}
+.lp-logo .logo-mark{border-radius:11px}
+.lp-links{display:flex;gap:clamp(.6rem,2vw,1.8rem)}
+.lp-links button{border:0;background:none;color:var(--lp-mut);font:600 1.08rem "Montserrat",sans-serif;cursor:pointer;padding:.4rem .2rem;transition:color .2s}
+.lp-links button:hover{color:var(--lp-ink)}
+.lp-right{display:flex;align-items:center;gap:.7rem}
+.lp-moon{display:grid;place-items:center;width:42px;height:42px;border:0;border-radius:50%;background:none;color:light-dark(#3a3f52,#d6dbe7);cursor:pointer}
+.lp-moon:hover{background:var(--lp-line)}
+.lp-btn{min-height:44px;padding:0 1.1rem;border-radius:12px;font:700 1rem "Montserrat",sans-serif;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.lp-ghost{background:var(--lp-card);color:var(--lp-ink);border:1px solid var(--lp-line);box-shadow:0 3px 0 var(--lp-line)}
+.lp-main{background:var(--lp-or);color:#fff;border:0;box-shadow:0 3px 0 var(--lp-or-d)}
+.lp-btn:hover{transform:translateY(-1px)}
+.lp-btn:active{transform:translateY(2px);box-shadow:none}
+.lp-hero{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(40px,9vh,110px) 20px clamp(40px,7vh,80px)}
+.lp-badge{display:flex;align-items:center;gap:.55rem;color:var(--lp-mut);font-size:.98rem;margin-bottom:clamp(22px,4vh,40px)}
+.lp-badge b{color:var(--lp-ink)}
+.lp-laurel{color:light-dark(#8a8f9c,#7b8396);flex:none;width:20px;height:42px}
+.lp-title{margin:0;display:flex;flex-direction:column;align-items:center;color:var(--lp-ink);font:800 clamp(2.5rem,7.4vw,6.1rem)/1.04 "Montserrat",sans-serif;letter-spacing:-.045em}
+.lp-title i{font-style:normal}
+.lp-title .d1{color:var(--lp-blue)}.lp-title .d2{color:var(--lp-or)}
+.lp-sub{max-width:44ch;margin:clamp(18px,3vh,30px) auto 0;color:var(--lp-mut);font-size:clamp(1.05rem,1.6vw,1.32rem);line-height:1.5}
+.lp-cta{display:inline-flex;align-items:center;gap:.8rem;margin-top:clamp(26px,5vh,48px);min-height:72px;padding:0 2.6rem;border:0;border-radius:14px;cursor:pointer;
+  background:var(--lp-or);color:#fff;font:700 clamp(1.1rem,1.7vw,1.4rem) "Montserrat",sans-serif;box-shadow:0 6px 0 var(--lp-or-d),0 16px 30px -10px rgba(242,100,28,.55);transition:transform .15s,box-shadow .15s}
+.lp-cta:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--lp-or-d),0 20px 34px -10px rgba(242,100,28,.6)}
+.lp-cta:active{transform:translateY(5px);box-shadow:0 1px 0 var(--lp-or-d)}
+.lp-cta svg{transition:transform .2s}.lp-cta:hover svg{transform:translateX(4px)}
+.lp-people{display:flex;flex-direction:column;align-items:center;gap:.7rem;margin-top:clamp(30px,5vh,46px)}
+.lp-people p{margin:0;color:var(--lp-mut);font-size:1rem}.lp-people b{color:var(--lp-ink)}
+.lp-avs{display:flex}
+.lp-av{position:relative;width:52px;height:52px;border-radius:50%;overflow:hidden;border:3px solid var(--lp-bg);margin-left:-12px;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.lp-av:first-child{margin-left:0}
+.lp-av:nth-child(1){background:#d9eef0}.lp-av:nth-child(2){background:#f6e7c8}.lp-av:nth-child(3){background:#f7d9d6}
+.lp-av:nth-child(4){background:#dbe4f3}.lp-av:nth-child(5){background:#d8efe9}.lp-av:nth-child(6){background:#fbe8cf}
+.lp-av .char{position:absolute;left:calc(50% - 47px);top:-17px;width:94px;height:188px;overflow:visible}
+.lp-feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1240px;width:100%;margin:0 auto;padding:0 clamp(16px,4vw,48px) 40px}
+.lp-card{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;text-align:left;padding:22px;border-radius:18px;border:1px solid var(--lp-line);background:var(--lp-card);color:var(--lp-ink);cursor:pointer;box-shadow:0 4px 0 var(--lp-line);transition:transform .15s}
+.lp-card:hover{transform:translateY(-3px)}
+.lp-card b{font:700 1.08rem "Montserrat",sans-serif}
+.lp-card span:last-child{color:var(--lp-mut);font-size:.95rem;line-height:1.45}
+.lp-ic{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;margin-bottom:.3rem;color:#fff}
+.lp-ic.c0{background:var(--lp-or)}.lp-ic.c1{background:var(--lp-blue)}.lp-ic.c2{background:#14a3a8}.lp-ic.c3{background:#7b61ff}
+.lp-foot{text-align:center;color:var(--lp-mut);font-size:.88rem;padding:0 20px 28px}
+@media (max-width:1000px){.lp-links{display:none}.lp-feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){
+  .lp-nav{padding:14px 14px}.lp-logo{font-size:1.25rem}.lp-logo .logo-mark{width:34px;height:34px}
+  .lp-ghost{display:none}.lp-btn{min-height:40px;padding:0 .9rem;font-size:.92rem}
+  .lp-badge{font-size:.82rem;max-width:34ch}.lp-badge .lp-laurel{display:none}
+  .lp-cta{min-height:60px;padding:0 1.6rem;width:100%;max-width:360px;justify-content:center}
+  .lp-feat{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.lp-cta,.lp-btn,.lp-card{transition:none}}

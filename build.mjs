@@ -30,6 +30,7 @@ const ORDER = [
   "components/LessonPlaylist.jsx",
   "components/RightsRoadmap.jsx",
   "pages/Tayyor.jsx",
+  "pages/Landing.jsx",
   "pages/Pages.jsx",
   "App.jsx"
 ];
