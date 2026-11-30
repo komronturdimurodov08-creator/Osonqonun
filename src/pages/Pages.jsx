@@ -16,7 +16,7 @@ const HOME_TOPICS = [
   { label: "Yoshingizga mos huquqlar", icon: "scales", tone: "c", to: "roadmap" },
   { label: "Hujjatni tushunish", icon: "scroll", tone: "d", to: "make" },
   { label: "Anonim savol", icon: "section", tone: "g", to: "make", mode: "savol" },
-  { label: "Imtihonga takrorlash", icon: "pen", tone: "h", to: "recap" }
+  { label: "Nazoratga tayyorlik", icon: "pen", tone: "h", to: "tayyor" }
 ];
 
 function HomePage({ go }) {
@@ -54,6 +54,7 @@ function HomePage({ go }) {
           ))}
         </div>
       </section>
+      <TayyorSummary go={go} />
       <section className="weekly">
         <div className="hero-player">
           <div className="label-row"><span className="pill hot">Haftaning multfilmi</span><span className="muted sm">Mehnat huquqi</span></div>

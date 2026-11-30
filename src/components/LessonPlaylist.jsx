@@ -40,7 +40,7 @@ function Quiz({ lesson, tl, onSeek }) {
               {order.map((oi) => (
                 <button key={oi} disabled={picked !== undefined}
                   className={cx("opt", picked !== undefined && oi === q.answer && "right", picked === oi && oi !== q.answer && "wrong")}
-                  onClick={() => setAns({ ...ans, [qi]: oi })}>{q.options[oi]}</button>
+                  onClick={() => { setAns({ ...ans, [qi]: oi }); Tayyor.record(lesson.id + "#" + qi, oi === q.answer, "lesson"); }}>{q.options[oi]}</button>
               ))}
             </div>
             {picked !== undefined && (
@@ -64,7 +64,10 @@ function Quiz({ lesson, tl, onSeek }) {
 
 function LessonPlaylist({ mode }) {
   const store = useStore();
-  const [cur, setCur] = useState(0);
+  const [cur, setCur] = useState(() => {
+    try { const v = sessionStorage.getItem("oq-lesson"); if (v !== null) { sessionStorage.removeItem("oq-lesson"); return Math.min(LESSONS.length - 1, Math.max(0, +v || 0)); } } catch (e) {}
+    return 0;
+  });
   const [seek, setSeek] = useState(null);
   const [recap, setRecap] = useState(mode === "recap");
   const topRef = useRef(null);
@@ -98,7 +101,7 @@ function LessonPlaylist({ mode }) {
           <div className="ready-top">
             <div className="ring" style={{ "--p": Math.min(100, r.pct) }}><span className="ready-pct">{r.pct}%</span></div>
             <div>
-              <b>{r.ready ? "Nazoratga tayyor ✓" : "Oraliq nazoratga tayyorlik"}</b>
+              <b>{r.ready ? "Nazoratga tayyor ✓" : "Oraliq nazoratga tayyorlik"}</b> <a className="sm" href="#tayyor">TayyorMi? rejasi →</a>
               <div className="muted sm">O'tish chegarasi: {store.threshold}% · darslar {r.watched}/{LESSONS.length} · testlar {r.quizzes}/{LESSONS.length}</div>
             </div>
           </div>

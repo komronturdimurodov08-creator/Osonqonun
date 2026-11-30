@@ -25,9 +25,11 @@ const ORDER = [
   "data/cases.js",
   "data/lessons.js",
   "data/roadmap.js",
+  "lib/tayyor.js",
   "components/CaseVideo.jsx",
   "components/LessonPlaylist.jsx",
   "components/RightsRoadmap.jsx",
+  "pages/Tayyor.jsx",
   "pages/Pages.jsx",
   "App.jsx"
 ];
@@ -62,8 +64,8 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="OsonQonun — qonunlarni multfilm orqali tushuntiruvchi platforma">
-<title>OsonQonun</title>
+<meta name="description" content="TayyorMi? — kursantlar uchun nazoratga tayyorgarlik va huquqiy video-ta'lim platformasi (OsonQonun video moduli bilan)">
+<title>TayyorMi?</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -73,7 +75,7 @@ ${css}
 </head>
 <body>
 <div id="root"></div>
-<noscript>OsonQonun ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
+<noscript>TayyorMi? ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
 <script>window.OQ_AUDIO_KEYS=${JSON.stringify(audioKeys)};</script>
 <script>${vendor}</script>
 <script>

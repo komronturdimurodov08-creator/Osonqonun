@@ -1,6 +1,13 @@
-# OsonQonun — MVP
+# TayyorMi? — OsonQonun video moduli bilan
 
-Qonunlarni o'zbek milliy personajlari (Afandi va Aqlvoy) ishtirokidagi multfilm uslubidagi videolar orqali tushuntiruvchi platforma. Lex hackatoni, 2-yo'nalish: "Huquqiy ta'lim va targ'ibot".
+Kursantlar uchun nazoratga tayyorgarlik va huquqiy video-ta'lim platformasi (Ta'lim hakatoni). Ikki loyiha birlashtirilgan:
+
+- **TayyorMi?** — oraliq va yakuniy nazoratga tayyorgarlik: prognoz, kunlik reja, mavzular xaritasi (yashil/sariq/qizil), xatolar daftari (1-3-7 kun takrorlash), sinov nazorati (vaqt cheklovi, shaffof rejim), o'qituvchi paneli. Kod: `src/lib/tayyor.js`, `src/pages/Tayyor.jsx`, sahifa `#tayyor`.
+- **OsonQonun** (Lex hackatoni, 2-yo'nalish) — qonunlarni Afandi va Aqlvoy ishtirokidagi multfilm-videolar orqali tushuntirish; lex.uz qidiruvi, Gemini ssenariy, ElevenLabs ovoz.
+
+Ikkalasi bitta ma'lumotga tayanadi: video dars testidagi, mashqdagi va sinovdagi har bir javob `Tayyor.record()` orqali yoziladi, prognoz va xatolar daftari shundan hisoblanadi.
+
+Hakamlarga ko'rsatish uchun: «Xatolar daftari» bo'limidagi «Hammasini bugunga o'tkazish (namoyish)» tugmasi 1-3-7 kunlik takrorlashni kutmasdan ko'rsatadi.
 
 ## Ishga tushirish
 

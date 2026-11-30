@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="OsonQonun — qonunlarni multfilm orqali tushuntiruvchi platforma">
-<title>OsonQonun</title>
+<meta name="description" content="TayyorMi? — kursantlar uchun nazoratga tayyorgarlik va huquqiy video-ta'lim platformasi (OsonQonun video moduli bilan)">
+<title>TayyorMi?</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -115,7 +115,7 @@ button{-webkit-tap-highlight-color:transparent}
 .site-foot a{display:block;color:#e4ecfb;text-decoration:none;padding:.2rem 0}.site-foot a:hover{color:#fff;text-decoration:underline}
 .foot-logo{font-family:"Montserrat",sans-serif;font-size:1.3rem;font-weight:800;color:#fff;margin-bottom:.4rem}.foot-logo b{color:var(--saf)}
 .foot-note{font-size:.8rem;color:#a9bbdc;margin-top:.6rem}
-.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;grid-template-columns:repeat(4,minmax(0,1fr));
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;grid-template-columns:repeat(5,minmax(0,1fr));
   background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
   border-top:1px solid var(--line);box-shadow:0 -8px 24px -10px var(--sh-c2);padding:.3rem .25rem calc(.3rem + env(safe-area-inset-bottom))}
 .bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;min-height:58px;text-decoration:none;color:var(--muted);font-size:.74rem;font-weight:800;text-align:center;line-height:1.15;padding:.15rem;border-radius:14px;transition:color var(--t)}
@@ -751,6 +751,71 @@ textarea:focus,input:focus,select:focus{border-color:var(--accent);outline:none;
   .mk-ideas{clear:both}
 }
 
+/* ================= TayyorMi?: nazoratga tayyorgarlik ================= */
+.tm-q{color:var(--saf)}
+.tm-pick{display:flex;flex-wrap:wrap;gap:.8rem}
+.tm-pick label,.tm-exam label{display:flex;flex-direction:column;gap:.2rem;flex:1 1 220px}
+.tm select,.tm input[type=date],.tm-exam input{min-height:44px;border:1.5px solid var(--line-2);border-radius:12px;background:var(--card);padding:.4rem .7rem;font-weight:700}
+.tm-forecast{border-left:6px solid var(--saf)}
+.tm-forecast.is-ready{border-left-color:var(--ok)}
+.tm-fc-top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem;align-items:center}
+.tm-fc-msg{font-size:clamp(1.02rem,1.6vw,1.2rem);font-weight:800;margin:.25rem 0 .3rem;line-height:1.4}
+.tm-days{display:grid;place-items:center;min-width:84px;padding:.6rem .8rem;border-radius:16px;background:var(--accent-soft);color:var(--accent);text-align:center}
+.tm-days b{font:900 2rem/1 "Montserrat",sans-serif}.tm-days span{font-size:.8rem;font-weight:800}
+@media (max-width:640px){.tm-fc-top{grid-template-columns:auto minmax(0,1fr)}.tm-days{grid-column:1/-1;display:flex;gap:.4rem;justify-content:center}}
+.tm-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:var(--s4);align-items:start}
+@media (max-width:960px){.tm-grid{grid-template-columns:1fr}}
+.tm-legend{display:flex;flex-wrap:wrap;gap:.3rem .8rem;color:var(--muted)}
+.tm-legend span{display:inline-flex;align-items:center;gap:.3rem}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--line-2)}
+.dot.green,.tm-chip.green,.tm-bar i.green{background:var(--ok)}
+.dot.yellow,.tm-chip.yellow,.tm-bar i.yellow{background:var(--saf)}
+.dot.red,.tm-chip.red,.tm-bar i.red{background:var(--anor)}
+.tm-topics,.tm-plan,.tm-mistakes,.tm-break,.tm-hist,.tm-facts{list-style:none;margin:0;padding:0}
+.tm-topic-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.7rem;align-items:center;padding:.7rem 0;border-top:1px solid var(--line)}
+.tm-topic-row:first-child{border-top:0}
+.tm-chip{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--line-2);color:#fff;font-weight:900}
+.tm-chip.yellow{color:#3b2a00}
+.tm-tt b{display:block;line-height:1.3}.tm-tt small{color:var(--muted);font-weight:700}
+.tm-bar{height:6px;border-radius:99px;background:var(--soft);margin-top:.35rem;overflow:hidden}
+.tm-bar i{display:block;height:100%;border-radius:99px;transition:width .4s var(--ease)}
+@media (max-width:520px){.tm-topic-row{grid-template-columns:auto minmax(0,1fr)}.tm-row-act{grid-column:2}}
+.tm-plan li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.7rem;align-items:center;padding:.65rem 0;border-top:1px solid var(--line)}
+.tm-plan li:first-child{border-top:0}
+.tm-plan small{display:block}
+.tm-kind{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;font-weight:900;background:var(--accent-soft);color:var(--accent)}
+.tm-kind.k-review{background:var(--saf-soft);color:var(--saf-ink)}
+.tm-kind.k-trial{background:var(--tq-soft);color:var(--tq-ink)}
+.tm-make{margin-top:.8rem;padding-top:.7rem;border-top:1px dashed var(--line-2);color:var(--muted)}
+.tm-actions{margin-top:1rem}
+.tm-topic{margin:.2rem 0 .4rem}
+.tm-mistakes li{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start;padding:.7rem 0;border-top:1px solid var(--line)}
+.tm-mistakes li:first-child{border-top:0}
+.tm-mistakes small{display:block;margin-top:.15rem}
+.tm-mistakes .pill{flex:none}
+.tm-break li,.tm-hist li{display:flex;justify-content:space-between;gap:.8rem;padding:.5rem 0;border-top:1px solid var(--line)}
+.tm-break li:first-child,.tm-hist li:first-child{border-top:0}
+.pill.bad{background:var(--anor-soft);color:var(--anor-ink)}
+.tm-facts{display:flex;gap:.7rem;flex-wrap:wrap;margin:.3rem 0 .8rem}
+.tm-facts li{display:flex;flex-direction:column;align-items:center;min-width:90px;padding:.6rem .9rem;border-radius:14px;background:var(--soft)}
+.tm-facts b{font:900 1.6rem/1.1 "Montserrat",sans-serif;color:var(--accent)}.tm-facts span{font-size:.82rem;font-weight:800;color:var(--muted)}
+.tm-trial-bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--card);padding:.4rem 0 .6rem;border-bottom:1px solid var(--line)}
+.tm-trial-bar b{display:block;font-size:1.1rem}
+.tm-timer{font:900 1.8rem/1 "Montserrat",sans-serif;font-variant-numeric:tabular-nums;color:var(--accent);padding:.35rem .8rem;border-radius:12px;background:var(--accent-soft)}
+.tm-timer.low{color:var(--anor-ink);background:var(--anor-soft)}
+.opt.picked{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.opt.picked::before{background:var(--accent);color:#fff}
+.tm-result.good{border:2px solid var(--ok)}
+.tm-result.cancel{border:2px solid var(--anor);background:color-mix(in srgb,var(--anor) 6%,var(--card))}
+.tm-exams{display:grid;gap:.8rem}
+.tm-exam{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;padding:.8rem;border:1px solid var(--line);border-radius:14px;background:var(--card-2)}
+.tm-settings{display:grid;gap:.9rem}
+.tm-settings input[type=range]{display:block;width:100%;margin-top:.3rem}
+.tm-summary{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;border-left:6px solid var(--saf)}
+.tm-sum-txt{flex:1 1 260px;display:flex;flex-direction:column;gap:.15rem}
+.tm-sum-txt b{font-size:1.08rem}
+.hc .tm-chip,.hc .dot{outline:2px solid #000}
+
 /* Sahna: kamera, personaj joylari, kirish, gap pufakchasi, ekrandagi matn, subtitr (SceneRenderer.jsx) */
 .scene{position:absolute;inset:0;overflow:hidden;font-family:Nunito,system-ui,sans-serif}
 
@@ -1026,7 +1091,7 @@ textarea:focus,input:focus,select:focus{border-color:var(--accent);outline:none;
 </head>
 <body>
 <div id="root"></div>
-<noscript>OsonQonun ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
+<noscript>TayyorMi? ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
 <script>window.OQ_AUDIO_KEYS=["018d25c3","046ba83d","05b64b2c","08dddf50","0a267325","0ef5807c","1005a01d","11788423","127233f6","149ad47b","1565c248","1836b8b5","1ad2682b","1d285a3b","1d3efaae","1e929738","1ec6ce2e","20db2f8a","23a082e4","259a44a8","2679d4cd","280262d9","2986afd8","2c35310e","3140d5e8","348cae6f","350e8bd2","36937120","38e4524b","3c3f31c2","3d601a0a","3d7531e5","3ee1a5f7","42ccf6a4","44fb203a","4901b931","4be5d1c9","4bfe5646","4db63e8b","4fcec94a","52149377","5273742e","528f812a","5447053e","574395ec","575c31ee","5c7e346f","5ca987b4","5cc8e228","5f6f47ed","600f13e0","6131c39d","61393f9a","61962b46","638a90a5","63c31fdb","660e4a47","662da0e8","6640e9b2","69c17a2f","6a2502a9","6a98b677","6b615552","6ba796e5","6bf6cb2d","6d0b841d","6db22cb9","6ded95df","6f509239","717bbd2a","719128bf","72cd3303","73f61fb7","76fc8f7c","79462dd9","79da15ea","7aa22ace","82bcaf4b","84703c95","8475132f","85cf227b","86318ddd","89ca83aa","8b1c89a1","8d0afb83","8f8801dd","925806fa","92c17ce6","93b6dbd9","99cf62a5","9a895f09","9d525825","a087e95b","a1ca502a","a266f70b","a3e212ad","a776f63d","a7d1b84c","a7f0b87f","a8496738","aaae098a","ab52f41f","ae9b90c8","aef276b4","b00cd90d","b1fec2aa","b2354129","b2658608","b3288e1d","b9c4a762","ba230776","ba6faf13","ba947a2e","bbbbcac1","bc145e42","bde7d385","be57d933","beedf3cd","c1dbaf35","c1e04515","c27d4758","c2b982e8","c3402333","c4180d24","c4cfb4e5","c570e720","ca189222","cc0dae48","cd0b678a","cf5c6dd0","d00cac75","d05c2d93","d1634f9a","d56bae2a","d68b967c","d8686ec1","d8c2085e","d9dd4438","db1afb10","dc20de01","dec413f3","df01ac1b","e010706b","e16b8d18","e42805d3","e68ee18f","e94ed31d","ea58ddd4","ebc41b67","ee80b5ab","f21c7887","f485dfe5","f49531a4","f4f2d091","fa2083b1","fd8fbd45","ff8884fd","fff4be58"];</script>
 <script>(function(){var process={env:{NODE_ENV:"production"}};var defs={},cache={};
 function req(n){if(cache[n])return cache[n].exports;var m={exports:{}};cache[n]=m;defs[n](m,m.exports,req);return m.exports;}
@@ -1572,7 +1637,7 @@ exports.useSyncExternalStore = function (
 exports.useTransition = function () {
   return ReactSharedInternals.H.useTransition();
 };
-exports.version = "19.2.0";
+exports.version = "19.2.8";
 
 };
 defs["scheduler"]=function(module,exports,require){
@@ -2128,7 +2193,7 @@ exports.useFormState = function (action, initialState, permalink) {
 exports.useFormStatus = function () {
   return ReactSharedInternals.H.useHostTransitionStatus();
 };
-exports.version = "19.2.0";
+exports.version = "19.2.8";
 
 };
 defs["react-dom/client"]=function(module,exports,require){
@@ -18050,14 +18115,14 @@ ReactDOMHydrationRoot.prototype.unstable_scheduleHydration = function (target) {
 };
 var isomorphicReactPackageVersion$jscomp$inline_1840 = React.version;
 if (
-  "19.2.0" !==
+  "19.2.8" !==
   isomorphicReactPackageVersion$jscomp$inline_1840
 )
   throw Error(
     formatProdErrorMessage(
       527,
       isomorphicReactPackageVersion$jscomp$inline_1840,
-      "19.2.0"
+      "19.2.8"
     )
   );
 ReactDOMSharedInternals.findDOMNode = function (componentOrElement) {
@@ -18079,10 +18144,10 @@ ReactDOMSharedInternals.findDOMNode = function (componentOrElement) {
 };
 var internals$jscomp$inline_2347 = {
   bundleType: 0,
-  version: "19.2.0",
+  version: "19.2.8",
   rendererPackageName: "react-dom",
   currentDispatcherRef: ReactSharedInternals,
-  reconcilerVersion: "19.2.0"
+  reconcilerVersion: "19.2.8"
 };
 if ("undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__) {
   var hook$jscomp$inline_2348 = __REACT_DEVTOOLS_GLOBAL_HOOK__;
@@ -18180,7 +18245,7 @@ exports.hydrateRoot = function (container, initialChildren, options) {
   listenToAllSupportedEvents(container);
   return new ReactDOMHydrationRoot(initialChildren);
 };
-exports.version = "19.2.0";
+exports.version = "19.2.8";
 
 };
 window.React=req("react");window.ReactDOM=req("react-dom/client");})();</script>
@@ -18211,6 +18276,18 @@ const defaultState = {
   // offline saqlangan ssenariylar
   externalVideos: {},
   // scriptId -> { url, provider } — NotebookLM/YouTube batafsil videolari
+  exams: [],
+  // TayyorMi?: o'qituvchi kiritgan nazoratlar { id, name, date, upto }
+  examId: null,
+  uptoSel: {},
+  answers: {},
+  // savolId -> { c, w, last, t } — barcha javoblar (dars testi, mashq, sinov)
+  mistakes: {},
+  // savolId -> { stage, due } — xatolar daftari (1-3-7 kun)
+  trials: [],
+  // sinov nazorati urinishlari
+  trialCount: 10,
+  trialMin: 1,
   settings: { alphabet: "lat", bigFont: false, contrast: false, voice: true, voiceEngine: "auto", maleVoice: "", femaleVoice: "" }
 };
 const Store = (() => {
@@ -21319,6 +21396,149 @@ function rightScript(item, ageLabel, bg) {
   });
 }
 
+/* ---- lib/tayyor.js ---- */
+const DAY = 864e5;
+const todayKey = (t = Date.now()) => {
+  const d = new Date(t);
+  d.setHours(0, 0, 0, 0);
+  return d.getTime();
+};
+const addDays = (n, from = Date.now()) => todayKey(from) + n * DAY;
+const fmtDate = (t) => {
+  const d = new Date(t);
+  return String(d.getDate()).padStart(2, "0") + "." + String(d.getMonth() + 1).padStart(2, "0") + "." + d.getFullYear();
+};
+const toInputDate = (t) => {
+  const d = new Date(t);
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+};
+const fromInputDate = (s) => {
+  const [y, m, d] = String(s).split("-").map(Number);
+  return new Date(y, (m || 1) - 1, d || 1).getTime();
+};
+const TM_TOPICS = LESSONS.map((l, i) => ({
+  id: l.id,
+  n: i + 1,
+  title: l.title,
+  subject: l.script.subject || "Konstitutsiyaviy huquq",
+  questions: l.quiz.map((q, qi) => ({ ...q, id: l.id + "#" + qi, topic: l.id }))
+}));
+const QBANK = TM_TOPICS.flatMap((t) => t.questions);
+const qById = (id) => QBANK.find((q) => q.id === id);
+const topicById = (id) => TM_TOPICS.find((t) => t.id === id);
+const SRS_STEPS = [1, 3, 7];
+const Tayyor = {
+  ensure() {
+    const s = Store.get();
+    if (s.exams && s.exams.length) return;
+    Store.set((st) => ({
+      ...st,
+      exams: [
+        { id: "or1", name: "1-oraliq nazorat", date: addDays(9), upto: Math.min(3, TM_TOPICS.length) },
+        { id: "or2", name: "2-oraliq nazorat", date: addDays(30), upto: TM_TOPICS.length },
+        { id: "yak", name: "Yakuniy nazorat", date: addDays(55), upto: TM_TOPICS.length }
+      ],
+      examId: "or1"
+    }));
+  },
+  /* Har bir javob shu yerga yoziladi: video dars testi, mashq, xatolar daftari, sinov */
+  record(qid, ok, from) {
+    Store.set((s) => {
+      const a = { ...s.answers || {} };
+      const prev = a[qid] || { c: 0, w: 0 };
+      a[qid] = { c: prev.c + (ok ? 1 : 0), w: prev.w + (ok ? 0 : 1), last: ok, t: Date.now() };
+      const m = { ...s.mistakes || {} };
+      const cur = m[qid];
+      if (!ok) m[qid] = { stage: 0, due: addDays(SRS_STEPS[0]), added: cur && cur.added || Date.now() };
+      else if (cur && from === "review") {
+        const next = cur.stage + 1;
+        if (next >= SRS_STEPS.length) delete m[qid];
+        else m[qid] = { ...cur, stage: next, due: addDays(SRS_STEPS[next]) };
+      }
+      return { ...s, answers: a, mistakes: m };
+    });
+  },
+  /* Mavzu holati: oxirgi javoblar bo'yicha ball (0-100) va rang */
+  topicState(store, topic) {
+    const ans = store.answers || {};
+    const tried = topic.questions.filter((q) => ans[q.id]);
+    let score = null;
+    if (tried.length) {
+      const right = tried.filter((q) => ans[q.id].last).length;
+      score = Math.round(100 * (right + 0.35 * (topic.questions.length - tried.length)) / topic.questions.length);
+    } else if (store.quiz && store.quiz[topic.id]) score = Math.round(store.quiz[topic.id].correct / store.quiz[topic.id].total * 100);
+    const coverage = topic.questions.length ? tried.length / topic.questions.length : 0;
+    const watched = !!(store.watched && store.watched[topic.id]);
+    const th = store.threshold || 70;
+    let color = "grey";
+    if (score !== null) color = score >= th ? "green" : score >= th - 20 ? "yellow" : "red";
+    return { score, coverage, watched, color };
+  },
+  /* Prognoz: boshlanmagan mavzu 35%, faqat video ko'rilgan mavzu 50% deb olinadi */
+  forecast(store, topicIds) {
+    const th = store.threshold || 70;
+    const rows = topicIds.map((id) => {
+      const t = topicById(id);
+      return { t, st: Tayyor.topicState(store, t) };
+    });
+    if (!rows.length) return null;
+    const val = (st) => st.score !== null ? st.score : st.watched ? 50 : 35;
+    const est = rows.reduce((a, r) => a + val(r.st), 0) / rows.length;
+    const unknown = rows.filter((r) => r.st.score === null).length / rows.length;
+    const spread = Math.round(4 + 8 * unknown);
+    const weak = rows.filter((r) => r.st.color !== "green");
+    const target = Math.max(th, 85);
+    const ifClosed = rows.reduce((a, r) => a + (r.st.color === "green" ? val(r.st) : Math.max(val(r.st), target)), 0) / rows.length;
+    return {
+      low: Math.max(0, Math.round(est - spread)),
+      high: Math.min(100, Math.round(est + spread)),
+      est: Math.round(est),
+      weak: weak.map((r) => r.t),
+      ifClosed: Math.floor(ifClosed),
+      rows
+    };
+  },
+  daysLeft(exam) {
+    return Math.round((todayKey(exam.date) - todayKey()) / DAY);
+  },
+  dueMistakes(store) {
+    const now = todayKey();
+    return Object.entries(store.mistakes || {}).filter(([id, m]) => m.due <= now && qById(id)).map(([id, m]) => ({ q: qById(id), m }));
+  },
+  /* Bugungi reja: muddati kelgan xatolar + zaif mavzular kunlarga bo'lingan + oxirgi kunlarda sinov */
+  plan(store, exam, topicIds) {
+    const f = Tayyor.forecast(store, topicIds);
+    const days = Tayyor.daysLeft(exam);
+    const tasks = [];
+    const due = Tayyor.dueMistakes(store);
+    if (due.length) tasks.push({ kind: "review", text: "Xatolar daftari: " + due.length + " ta savolni takrorlang", n: due.length });
+    if (f) {
+      const order = { red: 0, grey: 1, yellow: 2, green: 3 };
+      const weak = f.rows.filter((r) => r.st.color !== "green").sort((a, b) => order[a.st.color] - order[b.st.color]);
+      const perDay = weak.length ? Math.ceil(weak.length / Math.max(1, days - 1)) : 0;
+      weak.slice(0, Math.max(1, perDay)).forEach((r) => {
+        if (!r.st.watched && r.st.color !== "yellow") tasks.push({ kind: "video", topic: r.t, text: "Video: \xAB" + r.t.title + "\xBB", sub: "Avval qisqa multfilmni ko'ring, keyin test" });
+        tasks.push({ kind: "practice", topic: r.t, text: "Mashq: \xAB" + r.t.title + "\xBB", sub: r.st.score === null ? "Hali yechilmagan" : "Hozirgi natija " + r.st.score + "%" });
+      });
+      if (days <= 2 || !weak.length) tasks.push({ kind: "trial", text: "Sinov nazoratini topshiring", sub: "Haqiqiy nazorat formatida, vaqt bilan" });
+    }
+    return tasks;
+  },
+  /* Namoyish uchun: barcha takrorlashlarni bugunga o'tkazish (hakamlar kutib o'tirmasligi uchun) */
+  pullDueToToday() {
+    Store.set((s) => {
+      const m = {};
+      Object.entries(s.mistakes || {}).forEach(([id, v]) => {
+        m[id] = { ...v, due: todayKey() };
+      });
+      return { ...s, mistakes: m };
+    });
+  },
+  topicsUpTo(n) {
+    return TM_TOPICS.slice(0, Math.max(1, Math.min(n, TM_TOPICS.length))).map((t) => t.id);
+  }
+};
+
 /* ---- components/CaseVideo.jsx ---- */
 function CaseVideo({ cs, onBack }) {
   const store = useStore();
@@ -21430,7 +21650,10 @@ function Quiz({ lesson, tl, onSeek }) {
         key: oi,
         disabled: picked !== void 0,
         className: cx("opt", picked !== void 0 && oi === q.answer && "right", picked === oi && oi !== q.answer && "wrong"),
-        onClick: () => setAns({ ...ans, [qi]: oi })
+        onClick: () => {
+          setAns({ ...ans, [qi]: oi });
+          Tayyor.record(lesson.id + "#" + qi, oi === q.answer, "lesson");
+        }
       },
       q.options[oi]
     ))), picked !== void 0 && /* @__PURE__ */ React.createElement("div", { className: cx("explain", picked === q.answer ? "good" : "bad") }, /* @__PURE__ */ React.createElement("span", null, picked === q.answer ? "To'g'ri. " : "Noto'g'ri. ", q.why), /* @__PURE__ */ React.createElement("button", { className: "link", onClick: () => onSeek(q.ref) }, "Bu javob ", fmtTime(sceneStart(tl, q.ref)), " da tushuntirilgan \u2192")));
@@ -21438,7 +21661,17 @@ function Quiz({ lesson, tl, onSeek }) {
 }
 function LessonPlaylist({ mode }) {
   const store = useStore();
-  const [cur, setCur] = useState(0);
+  const [cur, setCur] = useState(() => {
+    try {
+      const v = sessionStorage.getItem("oq-lesson");
+      if (v !== null) {
+        sessionStorage.removeItem("oq-lesson");
+        return Math.min(LESSONS.length - 1, Math.max(0, +v || 0));
+      }
+    } catch (e) {
+    }
+    return 0;
+  });
   const [seek, setSeek] = useState(null);
   const [recap, setRecap] = useState(mode === "recap");
   const topRef = useRef(null);
@@ -21465,7 +21698,7 @@ function LessonPlaylist({ mode }) {
   ), /* @__PURE__ */ React.createElement(Quiz, { key: les.id + "-q", lesson: les, tl, onSeek: (s) => {
     setSeek({ scene: s, n: Date.now() });
     topRef.current && topRef.current.scrollIntoView({ behavior: "smooth" });
-  } }), /* @__PURE__ */ React.createElement(VideoMeta, { script: les.script }))), /* @__PURE__ */ React.createElement("aside", { className: "lesson-side stack" }, /* @__PURE__ */ React.createElement("section", { className: cx("panel", "ready-card", r.ready && "is-ready") }, /* @__PURE__ */ React.createElement("div", { className: "ready-top" }, /* @__PURE__ */ React.createElement("div", { className: "ring", style: { "--p": Math.min(100, r.pct) } }, /* @__PURE__ */ React.createElement("span", { className: "ready-pct" }, r.pct, "%")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", null, r.ready ? "Nazoratga tayyor \u2713" : "Oraliq nazoratga tayyorlik"), /* @__PURE__ */ React.createElement("div", { className: "muted sm" }, "O'tish chegarasi: ", store.threshold, "% \xB7 darslar ", r.watched, "/", LESSONS.length, " \xB7 testlar ", r.quizzes, "/", LESSONS.length))), /* @__PURE__ */ React.createElement("div", { className: "meter" }, /* @__PURE__ */ React.createElement("i", { style: { width: Math.min(100, r.pct) + "%" } }), /* @__PURE__ */ React.createElement("b", { style: { left: store.threshold + "%" } })), r.weak.length > 0 && /* @__PURE__ */ React.createElement("p", { className: "sm" }, "Takrorlash kerak: ", r.weak.map((l) => l.title).join("; ")), /* @__PURE__ */ React.createElement("details", { className: "teacher" }, /* @__PURE__ */ React.createElement("summary", null, "O'qituvchi paneli"), /* @__PURE__ */ React.createElement("label", { className: "sm" }, "O'tish foizi: ", /* @__PURE__ */ React.createElement("b", null, store.threshold, "%"), /* @__PURE__ */ React.createElement("input", { type: "range", min: "50", max: "100", step: "5", value: store.threshold, onChange: (e) => Store.set({ threshold: +e.target.value }) })))), /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Pleylist"), /* @__PURE__ */ React.createElement("span", { className: "muted sm" }, r.watched, "/", LESSONS.length, " ko'rildi")), /* @__PURE__ */ React.createElement("ol", { className: "playlist" }, LESSONS.map((l, i) => {
+  } }), /* @__PURE__ */ React.createElement(VideoMeta, { script: les.script }))), /* @__PURE__ */ React.createElement("aside", { className: "lesson-side stack" }, /* @__PURE__ */ React.createElement("section", { className: cx("panel", "ready-card", r.ready && "is-ready") }, /* @__PURE__ */ React.createElement("div", { className: "ready-top" }, /* @__PURE__ */ React.createElement("div", { className: "ring", style: { "--p": Math.min(100, r.pct) } }, /* @__PURE__ */ React.createElement("span", { className: "ready-pct" }, r.pct, "%")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", null, r.ready ? "Nazoratga tayyor \u2713" : "Oraliq nazoratga tayyorlik"), " ", /* @__PURE__ */ React.createElement("a", { className: "sm", href: "#tayyor" }, "TayyorMi? rejasi \u2192"), /* @__PURE__ */ React.createElement("div", { className: "muted sm" }, "O'tish chegarasi: ", store.threshold, "% \xB7 darslar ", r.watched, "/", LESSONS.length, " \xB7 testlar ", r.quizzes, "/", LESSONS.length))), /* @__PURE__ */ React.createElement("div", { className: "meter" }, /* @__PURE__ */ React.createElement("i", { style: { width: Math.min(100, r.pct) + "%" } }), /* @__PURE__ */ React.createElement("b", { style: { left: store.threshold + "%" } })), r.weak.length > 0 && /* @__PURE__ */ React.createElement("p", { className: "sm" }, "Takrorlash kerak: ", r.weak.map((l) => l.title).join("; ")), /* @__PURE__ */ React.createElement("details", { className: "teacher" }, /* @__PURE__ */ React.createElement("summary", null, "O'qituvchi paneli"), /* @__PURE__ */ React.createElement("label", { className: "sm" }, "O'tish foizi: ", /* @__PURE__ */ React.createElement("b", null, store.threshold, "%"), /* @__PURE__ */ React.createElement("input", { type: "range", min: "50", max: "100", step: "5", value: store.threshold, onChange: (e) => Store.set({ threshold: +e.target.value }) })))), /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Pleylist"), /* @__PURE__ */ React.createElement("span", { className: "muted sm" }, r.watched, "/", LESSONS.length, " ko'rildi")), /* @__PURE__ */ React.createElement("ol", { className: "playlist" }, LESSONS.map((l, i) => {
     const q = store.quiz[l.id];
     return /* @__PURE__ */ React.createElement("li", { key: l.id }, /* @__PURE__ */ React.createElement("button", { className: cx("pl-item", !recap && i === cur && "active", store.watched[l.id] && "seen"), onClick: () => pick(i), "aria-current": !recap && i === cur ? "true" : void 0 }, /* @__PURE__ */ React.createElement("span", { className: "pl-n" }, store.watched[l.id] && (recap || i !== cur) ? "\u2713" : i + 1), /* @__PURE__ */ React.createElement("span", { className: "pl-t" }, l.title, /* @__PURE__ */ React.createElement("small", null, fmtTime(buildTimeline(l.script).total), store.watched[l.id] ? " \xB7 ko'rildi" : "", q ? " \xB7 test " + q.correct + "/" + q.total : ""))));
   })), /* @__PURE__ */ React.createElement("button", { className: cx("btn", "full", recap ? "" : "ghost"), onClick: () => setRecap(true) }, "Imtihondan oldin takrorlash (1 daqiqa)"))));
@@ -21488,6 +21721,253 @@ function RightsRoadmap() {
   })), /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("h3", null, "Har qanday yoshda"), /* @__PURE__ */ React.createElement("div", { className: "grid-2" }, ALWAYS_RIGHTS.map((it, i) => /* @__PURE__ */ React.createElement("div", { key: i, className: "tl-card" }, /* @__PURE__ */ React.createElement("div", { className: "row between wrap gap-sm" }, /* @__PURE__ */ React.createElement("b", null, it.title), /* @__PURE__ */ React.createElement("span", { className: "ref notr" }, it.ref)), /* @__PURE__ */ React.createElement("p", null, it.text), /* @__PURE__ */ React.createElement("button", { className: "btn sm", onClick: () => open(it, { label: "Har qanday yosh", bg: "sud" }) }, "\u25B6 1 daqiqalik multfilm")))), /* @__PURE__ */ React.createElement("p", { className: "disclaimer" }, "Namuna kontent: moddalar lex.uz dagi amaldagi tahrirlar asosida tayyorlangan, yurist tekshiruvidan o'tishi kerak.")));
 }
 
+/* ---- pages/Tayyor.jsx ---- */
+const COLOR_LABEL = { green: "O'zlashtirilgan", yellow: "Takrorlash kerak", red: "Zaif", grey: "Boshlanmagan" };
+function openLesson(go, topicId) {
+  const i = LESSONS.findIndex((l) => l.id === topicId);
+  try {
+    sessionStorage.setItem("oq-lesson", String(Math.max(0, i)));
+  } catch (e) {
+  }
+  go("lessons");
+}
+function useExam(store) {
+  const exams = store.exams || [];
+  const exam = exams.find((e) => e.id === store.examId) || exams[0];
+  const upto = exam ? store.uptoSel && store.uptoSel[exam.id] || exam.upto : 1;
+  return { exams, exam, upto, topicIds: Tayyor.topicsUpTo(upto) };
+}
+function Practice({ questions, mode, title, onClose }) {
+  const [i, setI] = useState(0);
+  const [picked, setPicked] = useState(null);
+  const [right, setRight] = useState(0);
+  const q = questions[i];
+  if (!q) {
+    return /* @__PURE__ */ React.createElement("section", { className: "panel tm-practice" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, title)), /* @__PURE__ */ React.createElement("p", { className: "overall" }, "Natija: ", right, " / ", questions.length), /* @__PURE__ */ React.createElement("p", { className: "muted sm" }, mode === "review" ? "To'g'ri javob berilgan savollar keyingi bosqichga o'tdi (3 yoki 7 kundan keyin yana chiqadi)." : "Javoblar mavzular xaritasi va prognozga qo'shildi."), /* @__PURE__ */ React.createElement("button", { className: "btn", onClick: onClose }, "Rejaga qaytish"));
+  }
+  const order = shuffled(q.options, i + 3 + q.id.length);
+  const choose = (oi) => {
+    if (picked !== null) return;
+    setPicked(oi);
+    const ok = oi === q.answer;
+    if (ok) setRight((r) => r + 1);
+    Tayyor.record(q.id, ok, mode);
+  };
+  const t = topicById(q.topic);
+  return /* @__PURE__ */ React.createElement("section", { className: "panel tm-practice", "aria-live": "polite" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, title), /* @__PURE__ */ React.createElement("span", { className: "muted sm" }, i + 1, " / ", questions.length)), /* @__PURE__ */ React.createElement("div", { className: "quiz-progress", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("div", { className: "meter" }, /* @__PURE__ */ React.createElement("i", { style: { width: i / questions.length * 100 + "%" } }))), /* @__PURE__ */ React.createElement("p", { className: "tm-topic sm muted" }, t ? t.n + "-mavzu \xB7 " + t.title : ""), /* @__PURE__ */ React.createElement("div", { className: "quiz-q" }, /* @__PURE__ */ React.createElement("p", { className: "q" }, q.q), /* @__PURE__ */ React.createElement("div", { className: "opts" }, order.map((oi) => /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      key: oi,
+      disabled: picked !== null,
+      onClick: () => choose(oi),
+      className: cx("opt", picked !== null && oi === q.answer && "right", picked === oi && oi !== q.answer && "wrong")
+    },
+    q.options[oi]
+  ))), picked !== null && /* @__PURE__ */ React.createElement("div", { className: cx("explain", picked === q.answer ? "good" : "bad") }, /* @__PURE__ */ React.createElement("span", null, picked === q.answer ? "To'g'ri. " : "Noto'g'ri. Savol xatolar daftariga yozildi \u2014 ertaga yana chiqadi. ", q.why))), /* @__PURE__ */ React.createElement("div", { className: "row gap wrap tm-actions" }, /* @__PURE__ */ React.createElement("button", { className: "btn", disabled: picked === null, onClick: () => {
+    setI(i + 1);
+    setPicked(null);
+  } }, i + 1 < questions.length ? "Keyingi savol" : "Yakunlash"), /* @__PURE__ */ React.createElement("button", { className: "btn ghost", onClick: onClose }, "To'xtatish")));
+}
+function ForecastCard({ store, exam, f }) {
+  const days = Tayyor.daysLeft(exam);
+  const th = store.threshold || 70;
+  const ok = f && f.low >= th && !f.weak.length;
+  let msg;
+  if (days < 0) msg = exam.name + " " + fmtDate(exam.date) + " da o'tgan. O'qituvchi keyingi nazorat sanasini kiritadi.";
+  else if (!f) msg = "Mavzular tanlanmagan.";
+  else {
+    const when = days === 0 ? "Nazorat bugun." : days + " kun qoldi.";
+    msg = when + " Hozirgi tempda kutilayotgan natija " + f.low + "\u2013" + f.high + "%.";
+    if (f.weak.length) msg += " " + f.weak.length + " ta zaif mavzuni yopsangiz, " + f.ifClosed + "% dan oshadi.";
+    else msg += " Barcha mavzular o'zlashtirilgan \u2014 sinov nazorati bilan mustahkamlang.";
+  }
+  return /* @__PURE__ */ React.createElement("section", { className: cx("panel", "tm-forecast", ok && "is-ready") }, /* @__PURE__ */ React.createElement("div", { className: "tm-fc-top" }, /* @__PURE__ */ React.createElement("div", { className: "ring", style: { "--p": f ? f.est : 0 } }, /* @__PURE__ */ React.createElement("span", { className: "ready-pct" }, f ? f.est + "%" : "\u2013")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("span", { className: "eyebrow" }, "Prognoz \xB7 ", exam.name), /* @__PURE__ */ React.createElement("p", { className: "tm-fc-msg" }, "\xAB", msg, "\xBB"), /* @__PURE__ */ React.createElement("p", { className: "muted sm" }, "Nazorat sanasi: ", fmtDate(exam.date), " \xB7 o'tish chegarasi ", th, "%")), /* @__PURE__ */ React.createElement("div", { className: "tm-days", "aria-label": "Nazoratgacha " + Math.max(days, 0) + " kun" }, /* @__PURE__ */ React.createElement("b", null, Math.max(days, 0)), /* @__PURE__ */ React.createElement("span", null, "kun"))));
+}
+function TopicMap({ store, f, go, onPractice }) {
+  if (!f) return null;
+  return /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Mavzular xaritasi"), /* @__PURE__ */ React.createElement("div", { className: "tm-legend sm" }, ["green", "yellow", "red", "grey"].map((c) => /* @__PURE__ */ React.createElement("span", { key: c }, /* @__PURE__ */ React.createElement("i", { className: "dot " + c }), COLOR_LABEL[c])))), /* @__PURE__ */ React.createElement("ul", { className: "tm-topics" }, f.rows.map(({ t, st }) => /* @__PURE__ */ React.createElement("li", { key: t.id, className: "tm-topic-row c-" + st.color }, /* @__PURE__ */ React.createElement("span", { className: "tm-chip " + st.color }, t.n), /* @__PURE__ */ React.createElement("div", { className: "tm-tt" }, /* @__PURE__ */ React.createElement("b", null, t.title), /* @__PURE__ */ React.createElement("small", null, COLOR_LABEL[st.color], st.score !== null ? " \xB7 " + st.score + "%" : "", st.watched ? " \xB7 video ko'rilgan" : ""), /* @__PURE__ */ React.createElement("div", { className: "tm-bar" }, /* @__PURE__ */ React.createElement("i", { className: st.color, style: { width: (st.score || 0) + "%" } }))), /* @__PURE__ */ React.createElement("div", { className: "row gap-sm tm-row-act" }, /* @__PURE__ */ React.createElement("button", { className: "btn ghost sm", onClick: () => openLesson(go, t.id) }, "Video"), /* @__PURE__ */ React.createElement("button", { className: "btn tonal sm", onClick: () => onPractice(t) }, "Mashq"))))));
+}
+function PlanCard({ tasks, go, onPractice, onReview, onTrial }) {
+  return /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Bugungi reja"), /* @__PURE__ */ React.createElement("span", { className: "pill tq" }, tasks.length, " ta vazifa")), tasks.length === 0 ? /* @__PURE__ */ React.createElement("p", { className: "muted" }, "Bugun uchun vazifa yo'q.") : /* @__PURE__ */ React.createElement("ol", { className: "tm-plan" }, tasks.map((k, i) => /* @__PURE__ */ React.createElement("li", { key: i }, /* @__PURE__ */ React.createElement("span", { className: "tm-kind k-" + k.kind, "aria-hidden": "true" }, { video: "\u25B6", practice: "\u270E", review: "\u21BB", trial: "\u23F1" }[k.kind]), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", null, k.text), k.sub && /* @__PURE__ */ React.createElement("small", { className: "muted" }, k.sub)), /* @__PURE__ */ React.createElement("button", { className: "btn sm", onClick: () => {
+    if (k.kind === "video") openLesson(go, k.topic.id);
+    else if (k.kind === "practice") onPractice(k.topic);
+    else if (k.kind === "review") onReview();
+    else onTrial();
+  } }, "Boshlash")))), /* @__PURE__ */ React.createElement("div", { className: "tm-make sm" }, "Moddani tushunmadingizmi? ", /* @__PURE__ */ React.createElement("button", { className: "link", onClick: () => go("make") }, "Uni qisqa multfilmga aylantiring \u2192")));
+}
+function MistakesTab({ store, onReview }) {
+  const all = Object.entries(store.mistakes || {}).map(([id, m]) => ({ q: qById(id), m })).filter((x) => x.q).sort((a, b) => a.m.due - b.m.due);
+  const due = Tayyor.dueMistakes(store);
+  const stageTxt = (m) => ["1-kun", "3-kun", "7-kun"][m.stage] + " takrori";
+  return /* @__PURE__ */ React.createElement("div", { className: "stack" }, /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Xatolar daftari"), /* @__PURE__ */ React.createElement("span", { className: "pill" }, all.length, " ta savol")), /* @__PURE__ */ React.createElement("p", { className: "muted sm" }, "Xato qilingan savol 1, 3 va 7 kundan keyin qayta chiqadi. Uch marta ketma-ket to'g'ri javob berilsa, daftardan chiqadi."), /* @__PURE__ */ React.createElement("div", { className: "row gap wrap" }, /* @__PURE__ */ React.createElement("button", { className: "btn", disabled: !due.length, onClick: () => onReview(due.map((x) => x.q)) }, "Bugungi takrorlash (", due.length, ")"), all.length > due.length && /* @__PURE__ */ React.createElement("button", { className: "btn ghost sm", onClick: () => Tayyor.pullDueToToday(), title: "Namoyish uchun" }, "Hammasini bugunga o'tkazish (namoyish)"))), all.length > 0 && /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("ul", { className: "tm-mistakes" }, all.map(({ q, m }) => /* @__PURE__ */ React.createElement("li", { key: q.id }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", null, q.q), /* @__PURE__ */ React.createElement("small", { className: "muted" }, topicById(q.topic).title, " \xB7 to'g'ri javob: ", q.options[q.answer])), /* @__PURE__ */ React.createElement("span", { className: cx("pill", m.due <= todayKey() ? "hot" : "") }, m.due <= todayKey() ? "Bugun" : fmtDate(m.due), " \xB7 ", stageTxt(m)))))), all.length === 0 && /* @__PURE__ */ React.createElement("p", { className: "muted" }, "Daftar bo'sh. Mashq yoki sinovda xato qilingan savollar shu yerga tushadi."));
+}
+function TrialRun({ exam, questions, minutes, onEnd }) {
+  const [ans, setAns] = useState({});
+  const [left, setLeft] = useState(minutes * 60);
+  const phase = useRef("run");
+  const entered = useRef(false);
+  const boxRef = useRef(null);
+  const cancel = (reason) => {
+    if (phase.current !== "run") return;
+    phase.current = "cancel";
+    try {
+      if (document.fullscreenElement) document.exitFullscreen();
+    } catch (e) {
+    }
+    const rec = { id: uid(), exam: exam.name, at: Date.now(), status: "cancel", reason, total: questions.length };
+    Store.set((s) => ({ ...s, trials: [rec, ...s.trials || []].slice(0, 20) }));
+    onEnd(rec);
+  };
+  const finish = () => {
+    if (phase.current !== "run") return;
+    phase.current = "done";
+    try {
+      if (document.fullscreenElement) document.exitFullscreen();
+    } catch (e) {
+    }
+    const perTopic = {};
+    let right = 0;
+    questions.forEach((q, i) => {
+      const ok = ans[i] === q.answer;
+      if (ok) right++;
+      Tayyor.record(q.id, ok, "trial");
+      const p = perTopic[q.topic] || { r: 0, n: 0 };
+      perTopic[q.topic] = { r: p.r + (ok ? 1 : 0), n: p.n + 1 };
+    });
+    const rec = {
+      id: uid(),
+      exam: exam.name,
+      at: Date.now(),
+      status: "done",
+      right,
+      total: questions.length,
+      pct: Math.round(right / questions.length * 100),
+      perTopic,
+      wrong: questions.map((q, i) => ({ q, a: ans[i] })).filter((x) => x.a !== x.q.answer).map((x) => ({ id: x.q.id, a: x.a }))
+    };
+    Store.set((s) => ({ ...s, trials: [rec, ...s.trials || []].slice(0, 20) }));
+    onEnd(rec);
+  };
+  const finishRef = useRef(finish);
+  finishRef.current = finish;
+  const cancelRef = useRef(cancel);
+  cancelRef.current = cancel;
+  useEffect(() => {
+    const el = document.documentElement;
+    try {
+      const p = el.requestFullscreen && el.requestFullscreen();
+      if (p && p.then) p.then(() => {
+        entered.current = true;
+      }).catch(() => {
+      });
+    } catch (e) {
+    }
+    const onVis = () => {
+      if (document.hidden) cancelRef.current("Boshqa oyna yoki ilovaga o'tildi");
+    };
+    const onFs = () => {
+      if (document.fullscreenElement) entered.current = true;
+      else if (entered.current) cancelRef.current("To'liq ekran rejimidan chiqildi");
+    };
+    document.addEventListener("visibilitychange", onVis);
+    document.addEventListener("fullscreenchange", onFs);
+    const tick = setInterval(() => setLeft((x) => {
+      if (x <= 1) {
+        clearInterval(tick);
+        setTimeout(() => finishRef.current(), 0);
+        return 0;
+      }
+      return x - 1;
+    }), 1e3);
+    return () => {
+      clearInterval(tick);
+      document.removeEventListener("visibilitychange", onVis);
+      document.removeEventListener("fullscreenchange", onFs);
+    };
+  }, []);
+  const done = Object.keys(ans).length;
+  return /* @__PURE__ */ React.createElement("section", { className: "panel tm-trial", ref: boxRef }, /* @__PURE__ */ React.createElement("div", { className: "tm-trial-bar" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("span", { className: "eyebrow" }, "Sinov nazorati \xB7 shaffof rejim"), /* @__PURE__ */ React.createElement("b", null, exam.name)), /* @__PURE__ */ React.createElement("div", { className: cx("tm-timer", left <= 60 && "low"), role: "timer", "aria-live": "off" }, fmtTime(left * 1e3))), /* @__PURE__ */ React.createElement("p", { className: "note warn sm" }, "Topshiriq davomida bu oynadan chiqsangiz yoki to'liq ekrandan chiqsangiz, urinish darhol yakunlanadi va \xABbekor qilingan\xBB deb belgilanadi."), /* @__PURE__ */ React.createElement("div", { className: "meter" }, /* @__PURE__ */ React.createElement("i", { style: { width: done / questions.length * 100 + "%" } })), questions.map((q, qi) => /* @__PURE__ */ React.createElement("div", { key: q.id, className: "quiz-q" }, /* @__PURE__ */ React.createElement("p", { className: "q" }, /* @__PURE__ */ React.createElement("b", null, qi + 1, "."), " ", q.q), /* @__PURE__ */ React.createElement("div", { className: "opts" }, shuffled(q.options, qi + 11).map((oi) => /* @__PURE__ */ React.createElement("button", { key: oi, className: cx("opt", ans[qi] === oi && "picked"), "aria-pressed": ans[qi] === oi, onClick: () => setAns({ ...ans, [qi]: oi }) }, q.options[oi]))))), /* @__PURE__ */ React.createElement("div", { className: "row gap wrap tm-actions" }, /* @__PURE__ */ React.createElement("button", { className: "btn big", onClick: finish }, "Yakunlash (", done, "/", questions.length, ")")));
+}
+function TrialResult({ rec, onClose }) {
+  if (rec.status === "cancel") {
+    return /* @__PURE__ */ React.createElement("section", { className: "panel tm-result cancel" }, /* @__PURE__ */ React.createElement("h3", null, "Urinish bekor qilindi"), /* @__PURE__ */ React.createElement("p", null, rec.reason, ". Shaffof nazorat rejimida bu urinish hisobga olinmaydi."), /* @__PURE__ */ React.createElement("button", { className: "btn", onClick: onClose }, "Qaytish"));
+  }
+  return /* @__PURE__ */ React.createElement("section", { className: cx("panel", "tm-result", rec.pct >= (Store.get().threshold || 70) && "good") }, /* @__PURE__ */ React.createElement("div", { className: "row gap wrap between" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("span", { className: "eyebrow" }, rec.exam, " \xB7 sinov natijasi"), /* @__PURE__ */ React.createElement("h3", null, rec.right, " / ", rec.total, " \xB7 ", rec.pct, "%")), /* @__PURE__ */ React.createElement("button", { className: "btn", onClick: onClose }, "Rejaga qaytish")), /* @__PURE__ */ React.createElement("h4", null, "Mavzular bo'yicha"), /* @__PURE__ */ React.createElement("ul", { className: "tm-break" }, Object.entries(rec.perTopic).map(([tid, p]) => /* @__PURE__ */ React.createElement("li", { key: tid }, /* @__PURE__ */ React.createElement("span", null, topicById(tid).title), /* @__PURE__ */ React.createElement("b", null, p.r, "/", p.n)))), rec.wrong.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("h4", null, "Xatolar tahlili"), /* @__PURE__ */ React.createElement("ul", { className: "tm-mistakes" }, rec.wrong.map((w) => {
+    const q = qById(w.id);
+    return /* @__PURE__ */ React.createElement("li", { key: w.id }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", null, q.q), /* @__PURE__ */ React.createElement("small", { className: "muted" }, "Sizning javobingiz: ", w.a === void 0 ? "javob berilmagan" : q.options[w.a], " \xB7 to'g'ri: ", q.options[q.answer], ". ", q.why)));
+  })), /* @__PURE__ */ React.createElement("p", { className: "muted sm" }, "Xato savollar xatolar daftariga yozildi.")));
+}
+function TrialTab({ store, exam, topicIds, onRunning }) {
+  const [run, setRun] = useState(null);
+  const [res, setRes] = useState(null);
+  const pool = QBANK.filter((q) => topicIds.includes(q.topic));
+  const n = Math.min(store.trialCount || 10, pool.length);
+  const minutes = Math.max(1, Math.round(n * (store.trialMin || 1)));
+  const start = () => {
+    const order = shuffled(pool, Date.now() % 997);
+    setRes(null);
+    setRun(order.slice(0, n).map((i) => pool[i]));
+    onRunning(true);
+  };
+  if (run) return /* @__PURE__ */ React.createElement(TrialRun, { exam, questions: run, minutes, onEnd: (r) => {
+    setRun(null);
+    setRes(r);
+    onRunning(false);
+  } });
+  if (res) return /* @__PURE__ */ React.createElement(TrialResult, { rec: res, onClose: () => setRes(null) });
+  const hist = store.trials || [];
+  return /* @__PURE__ */ React.createElement("div", { className: "stack" }, /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Sinov nazorati"), /* @__PURE__ */ React.createElement("span", { className: "pill" }, exam.name)), /* @__PURE__ */ React.createElement("ul", { className: "tm-facts" }, /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, n), /* @__PURE__ */ React.createElement("span", null, "savol")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, minutes), /* @__PURE__ */ React.createElement("span", null, "daqiqa")), /* @__PURE__ */ React.createElement("li", null, /* @__PURE__ */ React.createElement("b", null, topicIds.length), /* @__PURE__ */ React.createElement("span", null, "mavzu"))), /* @__PURE__ */ React.createElement("p", { className: "muted sm" }, "Haqiqiy nazorat formatida: vaqt cheklovi, javoblar oxirida tekshiriladi. Test to'liq ekranda o'tadi \u2014 boshqa oynaga o'tish urinishni bekor qiladi."), /* @__PURE__ */ React.createElement("button", { className: "btn big", disabled: !n, onClick: start }, "Sinovni boshlash")), hist.length > 0 && /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Urinishlar tarixi")), /* @__PURE__ */ React.createElement("ul", { className: "tm-hist" }, hist.map((h) => /* @__PURE__ */ React.createElement("li", { key: h.id }, /* @__PURE__ */ React.createElement("span", null, h.exam, /* @__PURE__ */ React.createElement("small", { className: "muted" }, " \xB7 ", fmtDate(h.at))), h.status === "cancel" ? /* @__PURE__ */ React.createElement("span", { className: "pill bad" }, "Bekor qilingan") : /* @__PURE__ */ React.createElement("b", null, h.right, "/", h.total, " \xB7 ", h.pct, "%"))))));
+}
+function TeacherTab({ store }) {
+  const exams = store.exams || [];
+  const setExam = (id, patch) => Store.set((s) => ({ ...s, exams: s.exams.map((e) => e.id === id ? { ...e, ...patch } : e) }));
+  const add = () => Store.set((s) => ({ ...s, exams: [...s.exams, { id: uid(), name: "Yangi nazorat", date: addDays(14), upto: TM_TOPICS.length }] }));
+  const del = (id) => Store.set((s) => ({ ...s, exams: s.exams.filter((e) => e.id !== id), examId: s.examId === id ? (s.exams[0] || {}).id : s.examId }));
+  const weakCount = (t) => Tayyor.topicState(store, t).color;
+  return /* @__PURE__ */ React.createElement("div", { className: "stack" }, /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Nazorat sanalari va mavzular"), /* @__PURE__ */ React.createElement("button", { className: "btn ghost sm", onClick: add }, "+ Nazorat qo'shish")), /* @__PURE__ */ React.createElement("p", { className: "muted sm" }, "Oraliq sanalari va mavzular ro'yxatini bir marta kiriting \u2014 kursantlar prognozi shu asosda hisoblanadi."), /* @__PURE__ */ React.createElement("div", { className: "tm-exams" }, exams.map((e) => /* @__PURE__ */ React.createElement("div", { key: e.id, className: "tm-exam" }, /* @__PURE__ */ React.createElement("label", null, /* @__PURE__ */ React.createElement("span", { className: "sm muted" }, "Nomi"), /* @__PURE__ */ React.createElement("input", { value: e.name, onChange: (ev) => setExam(e.id, { name: ev.target.value }) })), /* @__PURE__ */ React.createElement("label", null, /* @__PURE__ */ React.createElement("span", { className: "sm muted" }, "Sanasi"), /* @__PURE__ */ React.createElement("input", { type: "date", value: toInputDate(e.date), onChange: (ev) => ev.target.value && setExam(e.id, { date: fromInputDate(ev.target.value) }) })), /* @__PURE__ */ React.createElement("label", null, /* @__PURE__ */ React.createElement("span", { className: "sm muted" }, "Qaysi mavzugacha"), /* @__PURE__ */ React.createElement("select", { value: e.upto, onChange: (ev) => setExam(e.id, { upto: +ev.target.value }) }, TM_TOPICS.map((t) => /* @__PURE__ */ React.createElement("option", { key: t.id, value: t.n }, t.n, ". ", t.title)))), exams.length > 1 && /* @__PURE__ */ React.createElement("button", { className: "btn ghost sm", onClick: () => del(e.id), "aria-label": e.name + " ni o'chirish" }, "O'chirish"))))), /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Baholash sozlamalari")), /* @__PURE__ */ React.createElement("div", { className: "tm-settings" }, /* @__PURE__ */ React.createElement("label", { className: "sm" }, "O'tish chegarasi: ", /* @__PURE__ */ React.createElement("b", null, store.threshold, "%"), /* @__PURE__ */ React.createElement("input", { type: "range", min: "50", max: "100", step: "5", value: store.threshold, onChange: (e) => Store.set({ threshold: +e.target.value }) })), /* @__PURE__ */ React.createElement("label", { className: "sm" }, "Sinovdagi savollar soni: ", /* @__PURE__ */ React.createElement("b", null, store.trialCount || 10), /* @__PURE__ */ React.createElement("input", { type: "range", min: "3", max: Math.max(3, QBANK.length), step: "1", value: store.trialCount || 10, onChange: (e) => Store.set({ trialCount: +e.target.value }) })), /* @__PURE__ */ React.createElement("label", { className: "sm" }, "Bir savolga vaqt: ", /* @__PURE__ */ React.createElement("b", null, store.trialMin || 1, " daqiqa"), /* @__PURE__ */ React.createElement("input", { type: "range", min: "0.5", max: "3", step: "0.5", value: store.trialMin || 1, onChange: (e) => Store.set({ trialMin: +e.target.value }) })))), /* @__PURE__ */ React.createElement("section", { className: "panel" }, /* @__PURE__ */ React.createElement("div", { className: "panel-head" }, /* @__PURE__ */ React.createElement("h3", null, "Mavzular holati (shu qurilma)")), /* @__PURE__ */ React.createElement("p", { className: "muted sm" }, "Guruh bo'yicha umumiy ko'rinish server ulanganda chiqadi. Kursantning zaif mavzulari baholash va intizomga ta'sir qilmaydi."), /* @__PURE__ */ React.createElement("ul", { className: "tm-break" }, TM_TOPICS.map((t) => /* @__PURE__ */ React.createElement("li", { key: t.id }, /* @__PURE__ */ React.createElement("span", null, /* @__PURE__ */ React.createElement("i", { className: "dot " + weakCount(t) }), " ", t.title), /* @__PURE__ */ React.createElement("b", null, COLOR_LABEL[weakCount(t)]))))));
+}
+function TayyorPage({ go }) {
+  const store = useStore();
+  useEffect(() => {
+    Tayyor.ensure();
+  }, []);
+  const [tab, setTab] = useState("reja");
+  const [practice, setPractice] = useState(null);
+  const [running, setRunning] = useState(false);
+  const { exams, exam, upto, topicIds } = useExam(store);
+  if (!exam) return /* @__PURE__ */ React.createElement("p", { className: "muted" }, "Yuklanmoqda\u2026");
+  const f = Tayyor.forecast(store, topicIds);
+  const tasks = Tayyor.plan(store, exam, topicIds);
+  const startPractice = (t) => {
+    setPractice({ title: "Mashq: " + t.title, questions: t.questions, mode: "practice" });
+    window.scrollTo(0, 0);
+  };
+  const startReview = (qs) => {
+    const list = qs || Tayyor.dueMistakes(store).map((x) => x.q);
+    if (list.length) {
+      setPractice({ title: "Xatolar daftari: takrorlash", questions: list, mode: "review" });
+      setTab("reja");
+      window.scrollTo(0, 0);
+    }
+  };
+  return /* @__PURE__ */ React.createElement("div", { className: "stack-lg tm" }, /* @__PURE__ */ React.createElement("div", { className: "page-head" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h2", null, "Tayyor", /* @__PURE__ */ React.createElement("span", { className: "tm-q" }, "Mi?")), /* @__PURE__ */ React.createElement("p", { className: "muted" }, "Nazoratgacha qancha qoldi, qaysi mavzu zaif va bugun nima qilish kerak.")), !running && /* @__PURE__ */ React.createElement("div", { className: "seg", role: "tablist" }, [["reja", "Prognoz va reja"], ["xato", "Xatolar daftari"], ["sinov", "Sinov nazorati"], ["oqituvchi", "O'qituvchi"]].map(([k, l]) => /* @__PURE__ */ React.createElement("button", { key: k, role: "tab", "aria-selected": tab === k, className: cx(tab === k && "on"), onClick: () => {
+    setTab(k);
+    setPractice(null);
+  } }, l)))), !running && tab !== "oqituvchi" && /* @__PURE__ */ React.createElement("section", { className: "tm-pick" }, /* @__PURE__ */ React.createElement("label", null, /* @__PURE__ */ React.createElement("span", { className: "sm muted" }, "Nazorat"), /* @__PURE__ */ React.createElement("select", { value: exam.id, onChange: (e) => Store.set({ examId: e.target.value }) }, exams.map((e) => /* @__PURE__ */ React.createElement("option", { key: e.id, value: e.id }, e.name, " \xB7 ", fmtDate(e.date))))), /* @__PURE__ */ React.createElement("label", null, /* @__PURE__ */ React.createElement("span", { className: "sm muted" }, "Qaysi mavzugacha tayyorlanaman"), /* @__PURE__ */ React.createElement("select", { value: upto, onChange: (e) => Store.set((s) => ({ ...s, uptoSel: { ...s.uptoSel || {}, [exam.id]: +e.target.value } })) }, TM_TOPICS.map((t) => /* @__PURE__ */ React.createElement("option", { key: t.id, value: t.n }, t.n, ". ", t.title))))), tab === "reja" && (practice ? /* @__PURE__ */ React.createElement(Practice, { key: practice.title + practice.questions.length, ...practice, onClose: () => setPractice(null) }) : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(ForecastCard, { store, exam, f }), /* @__PURE__ */ React.createElement("div", { className: "tm-grid" }, /* @__PURE__ */ React.createElement(PlanCard, { tasks, go, onPractice: startPractice, onReview: () => startReview(), onTrial: () => setTab("sinov") }), /* @__PURE__ */ React.createElement(TopicMap, { store, f, go, onPractice: startPractice })))), tab === "xato" && /* @__PURE__ */ React.createElement(MistakesTab, { store, onReview: startReview }), tab === "sinov" && /* @__PURE__ */ React.createElement(TrialTab, { store, exam, topicIds, onRunning: setRunning }), tab === "oqituvchi" && /* @__PURE__ */ React.createElement(TeacherTab, { store }));
+}
+function TayyorSummary({ go }) {
+  const store = useStore();
+  useEffect(() => {
+    Tayyor.ensure();
+  }, []);
+  const { exam, topicIds } = useExam(store);
+  if (!exam) return null;
+  const f = Tayyor.forecast(store, topicIds);
+  const days = Tayyor.daysLeft(exam);
+  const due = Tayyor.dueMistakes(store).length;
+  return /* @__PURE__ */ React.createElement("section", { className: "panel tm-summary" }, /* @__PURE__ */ React.createElement("div", { className: "ring", style: { "--p": f ? f.est : 0 } }, /* @__PURE__ */ React.createElement("span", { className: "ready-pct" }, f ? f.est + "%" : "\u2013")), /* @__PURE__ */ React.createElement("div", { className: "tm-sum-txt" }, /* @__PURE__ */ React.createElement("span", { className: "eyebrow" }, "TayyorMi? \xB7 ", exam.name), /* @__PURE__ */ React.createElement("b", null, days >= 0 ? days + " kun qoldi" : "Nazorat o'tgan", f ? " \xB7 kutilayotgan natija " + f.low + "\u2013" + f.high + "%" : ""), /* @__PURE__ */ React.createElement("small", { className: "muted" }, f && f.weak.length ? f.weak.length + " ta zaif mavzu" : "Zaif mavzu yo'q", due ? " \xB7 " + due + " ta savol takrorlashni kutyapti" : "")), /* @__PURE__ */ React.createElement("button", { className: "btn", onClick: () => go("tayyor") }, "Bugungi reja"));
+}
+
 /* ---- pages/Pages.jsx ---- */
 function FeatIcon({ name }) {
   const d = {
@@ -21504,7 +21984,7 @@ const HOME_TOPICS = [
   { label: "Yoshingizga mos huquqlar", icon: "scales", tone: "c", to: "roadmap" },
   { label: "Hujjatni tushunish", icon: "scroll", tone: "d", to: "make" },
   { label: "Anonim savol", icon: "section", tone: "g", to: "make", mode: "savol" },
-  { label: "Imtihonga takrorlash", icon: "pen", tone: "h", to: "recap" }
+  { label: "Nazoratga tayyorlik", icon: "pen", tone: "h", to: "tayyor" }
 ];
 function HomePage({ go }) {
   const store = useStore();
@@ -21523,7 +22003,7 @@ function HomePage({ go }) {
     }
     go("make", "savol");
   };
-  return /* @__PURE__ */ React.createElement("div", { className: "stack-lg" }, /* @__PURE__ */ React.createElement("section", { className: "welcome", "aria-labelledby": "xush" }, /* @__PURE__ */ React.createElement("div", { className: "welcome-top" }, /* @__PURE__ */ React.createElement("h1", { id: "xush" }, "Xush kelibsiz!"), /* @__PURE__ */ React.createElement("form", { className: "search", role: "search", onSubmit: ask }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("circle", { cx: "11", cy: "11", r: "7", fill: "none", stroke: "currentColor", strokeWidth: "2.2" }), /* @__PURE__ */ React.createElement("path", { d: "m20 20-4-4", stroke: "currentColor", strokeWidth: "2.2", strokeLinecap: "round" })), /* @__PURE__ */ React.createElement("label", { htmlFor: "q", className: "sr" }, "Huquqiy savol"), /* @__PURE__ */ React.createElement("input", { id: "q", value: q, onChange: (e) => setQ(e.target.value), placeholder: "Savolingizni yozing, masalan \u2014 oylik kechiksa nima qilaman?" }), /* @__PURE__ */ React.createElement("button", { className: "search-go", type: "submit" }, "Multfilm olish"))), /* @__PURE__ */ React.createElement("div", { className: "topics" }, HOME_TOPICS.map((t) => /* @__PURE__ */ React.createElement("button", { key: t.label, className: "topic t-" + t.tone, onClick: () => go(t.to, t.mode) }, /* @__PURE__ */ React.createElement("svg", { className: "topic-ico", viewBox: "0 0 64 64", "aria-hidden": "true" }, LAW_ICONS[t.icon]), /* @__PURE__ */ React.createElement("span", null, t.label))))), /* @__PURE__ */ React.createElement("section", { className: "weekly" }, /* @__PURE__ */ React.createElement("div", { className: "hero-player" }, /* @__PURE__ */ React.createElement("div", { className: "label-row" }, /* @__PURE__ */ React.createElement("span", { className: "pill hot" }, "Haftaning multfilmi"), /* @__PURE__ */ React.createElement("span", { className: "muted sm" }, "Mehnat huquqi")), /* @__PURE__ */ React.createElement(VideoPlayer, { key: WEEKLY.id, script: WEEKLY, onWatched: () => Store.set((s) => ({ ...s, watched: { ...s.watched, [WEEKLY.id]: true } })) }))), /* @__PURE__ */ React.createElement("section", null, /* @__PURE__ */ React.createElement("div", { className: "section-title" }, /* @__PURE__ */ React.createElement("h2", null, "Nimadan boshlaymiz?")), /* @__PURE__ */ React.createElement("div", { className: "features" }, feats.map(([c, ic, t, d, on]) => /* @__PURE__ */ React.createElement("button", { key: ic, className: cx("feat", c), onClick: on }, /* @__PURE__ */ React.createElement("span", { className: "feat-ic" }, /* @__PURE__ */ React.createElement(FeatIcon, { name: ic })), /* @__PURE__ */ React.createElement("b", null, t), /* @__PURE__ */ React.createElement("span", { className: "d" }, d), /* @__PURE__ */ React.createElement("span", { className: "go", "aria-hidden": "true" }, "Ochish ", /* @__PURE__ */ React.createElement("span", null, "\u2192")))))), /* @__PURE__ */ React.createElement(VideoMeta, { script: WEEKLY }), /* @__PURE__ */ React.createElement("section", { className: "panel ask-strip" }, /* @__PURE__ */ React.createElement("div", { className: "row gap", style: { flex: "1 1 260px", alignItems: "flex-start" } }, /* @__PURE__ */ React.createElement("span", { className: "ask-ic", "aria-hidden": "true" }, "?"), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", null, "Savolingiz bormi?"), /* @__PURE__ */ React.createElement("p", { className: "muted" }, "Ro'yxatdan o'tmasdan anonim savol bering \u2014 javob qisqa multfilm shaklida."))), /* @__PURE__ */ React.createElement("button", { className: "btn", onClick: () => go("make", "savol") }, "Anonim savol berish")), store.saved.length > 0 && /* @__PURE__ */ React.createElement(SavedList, null));
+  return /* @__PURE__ */ React.createElement("div", { className: "stack-lg" }, /* @__PURE__ */ React.createElement("section", { className: "welcome", "aria-labelledby": "xush" }, /* @__PURE__ */ React.createElement("div", { className: "welcome-top" }, /* @__PURE__ */ React.createElement("h1", { id: "xush" }, "Xush kelibsiz!"), /* @__PURE__ */ React.createElement("form", { className: "search", role: "search", onSubmit: ask }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("circle", { cx: "11", cy: "11", r: "7", fill: "none", stroke: "currentColor", strokeWidth: "2.2" }), /* @__PURE__ */ React.createElement("path", { d: "m20 20-4-4", stroke: "currentColor", strokeWidth: "2.2", strokeLinecap: "round" })), /* @__PURE__ */ React.createElement("label", { htmlFor: "q", className: "sr" }, "Huquqiy savol"), /* @__PURE__ */ React.createElement("input", { id: "q", value: q, onChange: (e) => setQ(e.target.value), placeholder: "Savolingizni yozing, masalan \u2014 oylik kechiksa nima qilaman?" }), /* @__PURE__ */ React.createElement("button", { className: "search-go", type: "submit" }, "Multfilm olish"))), /* @__PURE__ */ React.createElement("div", { className: "topics" }, HOME_TOPICS.map((t) => /* @__PURE__ */ React.createElement("button", { key: t.label, className: "topic t-" + t.tone, onClick: () => go(t.to, t.mode) }, /* @__PURE__ */ React.createElement("svg", { className: "topic-ico", viewBox: "0 0 64 64", "aria-hidden": "true" }, LAW_ICONS[t.icon]), /* @__PURE__ */ React.createElement("span", null, t.label))))), /* @__PURE__ */ React.createElement(TayyorSummary, { go }), /* @__PURE__ */ React.createElement("section", { className: "weekly" }, /* @__PURE__ */ React.createElement("div", { className: "hero-player" }, /* @__PURE__ */ React.createElement("div", { className: "label-row" }, /* @__PURE__ */ React.createElement("span", { className: "pill hot" }, "Haftaning multfilmi"), /* @__PURE__ */ React.createElement("span", { className: "muted sm" }, "Mehnat huquqi")), /* @__PURE__ */ React.createElement(VideoPlayer, { key: WEEKLY.id, script: WEEKLY, onWatched: () => Store.set((s) => ({ ...s, watched: { ...s.watched, [WEEKLY.id]: true } })) }))), /* @__PURE__ */ React.createElement("section", null, /* @__PURE__ */ React.createElement("div", { className: "section-title" }, /* @__PURE__ */ React.createElement("h2", null, "Nimadan boshlaymiz?")), /* @__PURE__ */ React.createElement("div", { className: "features" }, feats.map(([c, ic, t, d, on]) => /* @__PURE__ */ React.createElement("button", { key: ic, className: cx("feat", c), onClick: on }, /* @__PURE__ */ React.createElement("span", { className: "feat-ic" }, /* @__PURE__ */ React.createElement(FeatIcon, { name: ic })), /* @__PURE__ */ React.createElement("b", null, t), /* @__PURE__ */ React.createElement("span", { className: "d" }, d), /* @__PURE__ */ React.createElement("span", { className: "go", "aria-hidden": "true" }, "Ochish ", /* @__PURE__ */ React.createElement("span", null, "\u2192")))))), /* @__PURE__ */ React.createElement(VideoMeta, { script: WEEKLY }), /* @__PURE__ */ React.createElement("section", { className: "panel ask-strip" }, /* @__PURE__ */ React.createElement("div", { className: "row gap", style: { flex: "1 1 260px", alignItems: "flex-start" } }, /* @__PURE__ */ React.createElement("span", { className: "ask-ic", "aria-hidden": "true" }, "?"), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("b", null, "Savolingiz bormi?"), /* @__PURE__ */ React.createElement("p", { className: "muted" }, "Ro'yxatdan o'tmasdan anonim savol bering \u2014 javob qisqa multfilm shaklida."))), /* @__PURE__ */ React.createElement("button", { className: "btn", onClick: () => go("make", "savol") }, "Anonim savol berish")), store.saved.length > 0 && /* @__PURE__ */ React.createElement(SavedList, null));
 }
 function GenSkeleton({ label }) {
   return /* @__PURE__ */ React.createElement("div", { className: "sk-card", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("div", { className: "sk-cap" }, /* @__PURE__ */ React.createElement("span", { className: "spinner" }), label), /* @__PURE__ */ React.createElement("div", { className: "sk sk-stage" }), /* @__PURE__ */ React.createElement("div", { className: "sk sk-line w60" }), /* @__PURE__ */ React.createElement("div", { className: "sk sk-line w80" }), /* @__PURE__ */ React.createElement("div", { className: "sk sk-line w40" }));
@@ -21922,12 +22402,13 @@ function ProfilePage() {
 }
 
 /* ---- App.jsx ---- */
-const ROUTES = ["home", "make", "savol", "learn", "lessons", "recap", "roadmap", "profile"];
-const TAB_OF = { home: "home", roadmap: "home", make: "make", savol: "make", learn: "learn", lessons: "learn", recap: "learn", profile: "profile" };
-const CRUMB = { make: "Multfilm yasash", savol: "Anonim savol", learn: "Darslar va kazuslar", lessons: "Video darslar", recap: "Takrorlash", roadmap: "Huquqlar yo'l xaritasi", profile: "Profil" };
+const ROUTES = ["home", "tayyor", "make", "savol", "learn", "lessons", "recap", "roadmap", "profile"];
+const TAB_OF = { home: "home", tayyor: "tayyor", roadmap: "home", make: "make", savol: "make", learn: "learn", lessons: "learn", recap: "learn", profile: "profile" };
+const CRUMB = { tayyor: "Tayyorgarlik", make: "Multfilm yasash", savol: "Anonim savol", learn: "Darslar va kazuslar", lessons: "Video darslar", recap: "Takrorlash", roadmap: "Huquqlar yo'l xaritasi", profile: "Profil" };
 function NavIcon({ name }) {
   const d = {
     home: "M3 11 12 3l9 8v10h-6v-6H9v6H3z",
+    tayyor: "M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.2 14.6-4.3-4.3 1.6-1.6 2.7 2.7 5.6-5.6 1.6 1.6z",
     make: "M4 5h12a2 2 0 0 1 2 2v1.5l3-2v11l-3-2V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm4 3v8l6-4z",
     learn: "M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17l7 4 7-4v-3.8L12 17z",
     lessons: "M4 4h16v12H4zm6 3v6l5-3zM8 19h8v2H8z",
@@ -21986,10 +22467,10 @@ function App() {
     } else go(route === "recap" || route === "lessons" ? "learn" : "home");
   };
   const tab = TAB_OF[route];
-  const nav = [["home", "Bosh sahifa", "Bosh sahifa"], ["make", "Multfilm yasash", "Yasash"], ["learn", "Darslar va kazuslar", "Darslar"], ["profile", "Profil", "Profil"]];
-  const side = [["home", "Bosh sahifa"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["roadmap", "Huquqlar yo'l xaritasi"], ["savol", "Anonim savol"], ["profile", "Profil"]];
+  const nav = [["home", "Bosh sahifa", "Bosh"], ["tayyor", "Tayyorgarlik", "Tayyorlik"], ["make", "Multfilm yasash", "Yasash"], ["learn", "Darslar va kazuslar", "Darslar"], ["profile", "Profil", "Profil"]];
+  const side = [["home", "Bosh sahifa"], ["tayyor", "Tayyorgarlik"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["roadmap", "Huquqlar yo'l xaritasi"], ["savol", "Anonim savol"], ["profile", "Profil"]];
   const cyr = store.settings.alphabet === "cyr";
-  return /* @__PURE__ */ React.createElement("div", { className: "app" }, /* @__PURE__ */ React.createElement(LawBackground, null), /* @__PURE__ */ React.createElement("aside", { className: "sidebar", "aria-label": "Bo'limlar" }, /* @__PURE__ */ React.createElement("a", { className: "logo", href: "#home", "aria-label": "OsonQonun bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, null), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Oson", /* @__PURE__ */ React.createElement("b", null, "Qonun"))), /* @__PURE__ */ React.createElement("p", { className: "side-label" }, "Xizmatlar"), /* @__PURE__ */ React.createElement("nav", { className: "side-nav" }, side.map(([k, label]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(route === k && "on"), "aria-current": route === k ? "page" : void 0 }, /* @__PURE__ */ React.createElement(NavIcon, { name: k }), /* @__PURE__ */ React.createElement("span", null, label)))), /* @__PURE__ */ React.createElement("div", { className: "side-help" }, /* @__PURE__ */ React.createElement("b", null, "Yordam kerakmi?"), /* @__PURE__ */ React.createElement("span", null, "Savolingizni anonim yozing \u2014 javob multfilm bo'lib keladi."), /* @__PURE__ */ React.createElement("a", { href: "#savol" }, "Savol berish"))), /* @__PURE__ */ React.createElement("div", { className: "content" }, /* @__PURE__ */ React.createElement("header", { className: "topbar" }, /* @__PURE__ */ React.createElement("a", { className: "mob-logo", href: "#home", "aria-label": "OsonQonun bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, { size: 38 }), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Oson", /* @__PURE__ */ React.createElement("b", null, "Qonun"))), /* @__PURE__ */ React.createElement("div", { className: "portal-title" }, "Huquqiy ta'lim va targ'ibot", /* @__PURE__ */ React.createElement("br", null), "interaktiv platformasi"), /* @__PURE__ */ React.createElement("div", { className: "top-actions" }, /* @__PURE__ */ React.createElement("button", { className: "round-act", onClick: () => setSetting("alphabet", cyr ? "lat" : "cyr"), "aria-label": "Alifboni almashtirish", title: "Alifboni almashtirish" }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico notr", "aria-hidden": "true" }, cyr ? "\u041A\u0438\u0440" : "Lot"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Alifbo"), /* @__PURE__ */ React.createElement("small", { className: "notr" }, cyr ? "\u041A\u0438\u0440\u0438\u043B\u043B \u2192 Lotin" : "Lotin \u2192 \u041A\u0438\u0440\u0438\u043B\u043B"))), /* @__PURE__ */ React.createElement("button", { className: cx("round-act", store.settings.bigFont && "on"), onClick: () => setSetting("bigFont", !store.settings.bigFont), "aria-pressed": !!store.settings.bigFont }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico", "aria-hidden": "true" }, "A+"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Shrift"), /* @__PURE__ */ React.createElement("small", null, "Kattaroq matn"))), /* @__PURE__ */ React.createElement("div", { className: "theme-switch", role: "group", "aria-label": "Rejim" }, /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "dark" && "on"), onClick: () => setSetting("theme", "dark"), "aria-pressed": theme === "dark", "aria-label": "Tungi rejim", title: "Tungi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinejoin: "round" }))), /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "light" && "on"), onClick: () => setSetting("theme", "light"), "aria-pressed": theme === "light", "aria-label": "Kunduzgi rejim", title: "Kunduzgi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "4.5", fill: "none", stroke: "currentColor", strokeWidth: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round" })))), /* @__PURE__ */ React.createElement("a", { className: "glow-btn", href: "#make" }, /* @__PURE__ */ React.createElement("i", { "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20" }, /* @__PURE__ */ React.createElement("path", { d: "M8 5v14l11-7z", fill: "currentColor" }))), "Multfilm yasash"))), /* @__PURE__ */ React.createElement("main", { className: "main" }, route !== "home" && /* @__PURE__ */ React.createElement("div", { className: "page-nav" }, /* @__PURE__ */ React.createElement("button", { className: "back-btn", onClick: back }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M15 5 8 12l7 7", fill: "none", stroke: "currentColor", strokeWidth: "2.4", strokeLinecap: "round", strokeLinejoin: "round" })), "Orqaga"), /* @__PURE__ */ React.createElement("nav", { className: "crumbs", "aria-label": "Siz shu yerdasiz" }, /* @__PURE__ */ React.createElement("a", { href: "#home" }, "Bosh sahifa"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/"), (route === "recap" || route === "lessons") && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/")), /* @__PURE__ */ React.createElement("span", { "aria-current": "page" }, CRUMB[route]))), route === "roadmap" && /* @__PURE__ */ React.createElement(RightsRoadmap, null), route === "home" && /* @__PURE__ */ React.createElement(HomePage, { go }), tab === "make" && /* @__PURE__ */ React.createElement(MakePage, { initialMode: route === "savol" ? "savol" : void 0 }), tab === "learn" && /* @__PURE__ */ React.createElement(LearnPage, { sub: route, go }), route === "profile" && /* @__PURE__ */ React.createElement(ProfilePage, null)), /* @__PURE__ */ React.createElement("footer", { className: "site-foot" }, /* @__PURE__ */ React.createElement("div", { className: "foot-grid" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "foot-logo notr" }, "Oson", /* @__PURE__ */ React.createElement("b", null, "Qonun")), /* @__PURE__ */ React.createElement("p", null, "Qonunlarni multfilm orqali tushuntiruvchi huquqiy ta'lim platformasi. Lex hackatoni, 2-yo'nalish: huquqiy ta'lim va targ'ibot.")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Bo'limlar"), /* @__PURE__ */ React.createElement("a", { href: "#make" }, "Multfilm yasash"), /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar"), /* @__PURE__ */ React.createElement("a", { href: "#roadmap" }, "Huquqlar yo'l xaritasi")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Manbalar"), /* @__PURE__ */ React.createElement("a", { href: "https://lex.uz", target: "_blank", rel: "noopener" }, "lex.uz \u2014 qonun hujjatlari bazasi"), /* @__PURE__ */ React.createElement("p", { className: "foot-note" }, "Videolar ta'limiy maqsadda tayyorlangan va yuridik maslahat hisoblanmaydi. Bu platforma davlat organining rasmiy sayti emas."))))), /* @__PURE__ */ React.createElement("nav", { className: "bottom-nav", "aria-label": "Asosiy menyu" }, nav.map(([k, label, short]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(tab === k && "on"), "aria-current": tab === k ? "page" : void 0, "aria-label": label }, /* @__PURE__ */ React.createElement("span", { className: "ni" }, /* @__PURE__ */ React.createElement(NavIcon, { name: k })), /* @__PURE__ */ React.createElement("span", null, short)))));
+  return /* @__PURE__ */ React.createElement("div", { className: "app" }, /* @__PURE__ */ React.createElement(LawBackground, null), /* @__PURE__ */ React.createElement("aside", { className: "sidebar", "aria-label": "Bo'limlar" }, /* @__PURE__ */ React.createElement("a", { className: "logo", href: "#home", "aria-label": "TayyorMi? bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, null), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?"))), /* @__PURE__ */ React.createElement("p", { className: "side-label" }, "Xizmatlar"), /* @__PURE__ */ React.createElement("nav", { className: "side-nav" }, side.map(([k, label]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(route === k && "on"), "aria-current": route === k ? "page" : void 0 }, /* @__PURE__ */ React.createElement(NavIcon, { name: k }), /* @__PURE__ */ React.createElement("span", null, label)))), /* @__PURE__ */ React.createElement("div", { className: "side-help" }, /* @__PURE__ */ React.createElement("b", null, "Yordam kerakmi?"), /* @__PURE__ */ React.createElement("span", null, "Savolingizni anonim yozing \u2014 javob multfilm bo'lib keladi."), /* @__PURE__ */ React.createElement("a", { href: "#savol" }, "Savol berish"))), /* @__PURE__ */ React.createElement("div", { className: "content" }, /* @__PURE__ */ React.createElement("header", { className: "topbar" }, /* @__PURE__ */ React.createElement("a", { className: "mob-logo", href: "#home", "aria-label": "TayyorMi? bosh sahifa" }, /* @__PURE__ */ React.createElement(LogoMark, { size: 38 }), /* @__PURE__ */ React.createElement("span", { className: "notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?"))), /* @__PURE__ */ React.createElement("div", { className: "portal-title" }, "Kursantlar uchun nazoratga tayyorgarlik", /* @__PURE__ */ React.createElement("br", null), "va huquqiy video-ta'lim platformasi"), /* @__PURE__ */ React.createElement("div", { className: "top-actions" }, /* @__PURE__ */ React.createElement("button", { className: "round-act", onClick: () => setSetting("alphabet", cyr ? "lat" : "cyr"), "aria-label": "Alifboni almashtirish", title: "Alifboni almashtirish" }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico notr", "aria-hidden": "true" }, cyr ? "\u041A\u0438\u0440" : "Lot"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Alifbo"), /* @__PURE__ */ React.createElement("small", { className: "notr" }, cyr ? "\u041A\u0438\u0440\u0438\u043B\u043B \u2192 Lotin" : "Lotin \u2192 \u041A\u0438\u0440\u0438\u043B\u043B"))), /* @__PURE__ */ React.createElement("button", { className: cx("round-act", store.settings.bigFont && "on"), onClick: () => setSetting("bigFont", !store.settings.bigFont), "aria-pressed": !!store.settings.bigFont }, /* @__PURE__ */ React.createElement("i", { className: "ra-ico", "aria-hidden": "true" }, "A+"), /* @__PURE__ */ React.createElement("span", { className: "ra-txt" }, /* @__PURE__ */ React.createElement("b", null, "Shrift"), /* @__PURE__ */ React.createElement("small", null, "Kattaroq matn"))), /* @__PURE__ */ React.createElement("div", { className: "theme-switch", role: "group", "aria-label": "Rejim" }, /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "dark" && "on"), onClick: () => setSetting("theme", "dark"), "aria-pressed": theme === "dark", "aria-label": "Tungi rejim", title: "Tungi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinejoin: "round" }))), /* @__PURE__ */ React.createElement("button", { className: cx("theme-btn", theme === "light" && "on"), onClick: () => setSetting("theme", "light"), "aria-pressed": theme === "light", "aria-label": "Kunduzgi rejim", title: "Kunduzgi rejim" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "24", height: "24", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "4.5", fill: "none", stroke: "currentColor", strokeWidth: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round" })))), /* @__PURE__ */ React.createElement("a", { className: "glow-btn", href: "#make" }, /* @__PURE__ */ React.createElement("i", { "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20" }, /* @__PURE__ */ React.createElement("path", { d: "M8 5v14l11-7z", fill: "currentColor" }))), "Multfilm yasash"))), /* @__PURE__ */ React.createElement("main", { className: "main" }, route !== "home" && /* @__PURE__ */ React.createElement("div", { className: "page-nav" }, /* @__PURE__ */ React.createElement("button", { className: "back-btn", onClick: back }, /* @__PURE__ */ React.createElement("svg", { viewBox: "0 0 24 24", width: "20", height: "20", "aria-hidden": "true" }, /* @__PURE__ */ React.createElement("path", { d: "M15 5 8 12l7 7", fill: "none", stroke: "currentColor", strokeWidth: "2.4", strokeLinecap: "round", strokeLinejoin: "round" })), "Orqaga"), /* @__PURE__ */ React.createElement("nav", { className: "crumbs", "aria-label": "Siz shu yerdasiz" }, /* @__PURE__ */ React.createElement("a", { href: "#home" }, "Bosh sahifa"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/"), (route === "recap" || route === "lessons") && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar"), /* @__PURE__ */ React.createElement("span", { "aria-hidden": "true" }, "/")), /* @__PURE__ */ React.createElement("span", { "aria-current": "page" }, CRUMB[route]))), route === "roadmap" && /* @__PURE__ */ React.createElement(RightsRoadmap, null), route === "home" && /* @__PURE__ */ React.createElement(HomePage, { go }), route === "tayyor" && /* @__PURE__ */ React.createElement(TayyorPage, { go }), tab === "make" && /* @__PURE__ */ React.createElement(MakePage, { initialMode: route === "savol" ? "savol" : void 0 }), tab === "learn" && /* @__PURE__ */ React.createElement(LearnPage, { sub: route, go }), route === "profile" && /* @__PURE__ */ React.createElement(ProfilePage, null)), /* @__PURE__ */ React.createElement("footer", { className: "site-foot" }, /* @__PURE__ */ React.createElement("div", { className: "foot-grid" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "foot-logo notr" }, "Tayyor", /* @__PURE__ */ React.createElement("b", null, "Mi?")), /* @__PURE__ */ React.createElement("p", null, "Kursantlar uchun nazoratga tayyorgarlik platformasi: test, kazus, prognoz va xatolar daftari. Video darslar \xABOsonQonun\xBB moduli asosida. Ta'lim hakatoni.")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Bo'limlar"), /* @__PURE__ */ React.createElement("a", { href: "#tayyor" }, "Tayyorgarlik"), /* @__PURE__ */ React.createElement("a", { href: "#make" }, "Multfilm yasash"), /* @__PURE__ */ React.createElement("a", { href: "#learn" }, "Darslar va kazuslar"), /* @__PURE__ */ React.createElement("a", { href: "#roadmap" }, "Huquqlar yo'l xaritasi")), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h3", null, "Manbalar"), /* @__PURE__ */ React.createElement("a", { href: "https://lex.uz", target: "_blank", rel: "noopener" }, "lex.uz \u2014 qonun hujjatlari bazasi"), /* @__PURE__ */ React.createElement("p", { className: "foot-note" }, "Videolar ta'limiy maqsadda tayyorlangan va yuridik maslahat hisoblanmaydi. Bu platforma davlat organining rasmiy sayti emas."))))), /* @__PURE__ */ React.createElement("nav", { className: "bottom-nav", "aria-label": "Asosiy menyu" }, nav.map(([k, label, short]) => /* @__PURE__ */ React.createElement("a", { key: k, href: "#" + k, className: cx(tab === k && "on"), "aria-current": tab === k ? "page" : void 0, "aria-label": label }, /* @__PURE__ */ React.createElement("span", { className: "ni" }, /* @__PURE__ */ React.createElement(NavIcon, { name: k })), /* @__PURE__ */ React.createElement("span", null, short)))));
 }
 ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
 

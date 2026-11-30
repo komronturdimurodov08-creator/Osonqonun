@@ -1,12 +1,13 @@
 /* App — navigatsiya (hash), sozlamalarni qo'llash, portal karkasi: yon menyu, yuqori panel, breadcrumb, footer, pastki 4 tugma */
 
-const ROUTES = ["home", "make", "savol", "learn", "lessons", "recap", "roadmap", "profile"];
-const TAB_OF = { home: "home", roadmap: "home", make: "make", savol: "make", learn: "learn", lessons: "learn", recap: "learn", profile: "profile" };
-const CRUMB = { make: "Multfilm yasash", savol: "Anonim savol", learn: "Darslar va kazuslar", lessons: "Video darslar", recap: "Takrorlash", roadmap: "Huquqlar yo'l xaritasi", profile: "Profil" };
+const ROUTES = ["home", "tayyor", "make", "savol", "learn", "lessons", "recap", "roadmap", "profile"];
+const TAB_OF = { home: "home", tayyor: "tayyor", roadmap: "home", make: "make", savol: "make", learn: "learn", lessons: "learn", recap: "learn", profile: "profile" };
+const CRUMB = { tayyor: "Tayyorgarlik", make: "Multfilm yasash", savol: "Anonim savol", learn: "Darslar va kazuslar", lessons: "Video darslar", recap: "Takrorlash", roadmap: "Huquqlar yo'l xaritasi", profile: "Profil" };
 
 function NavIcon({ name }) {
   const d = {
     home: "M3 11 12 3l9 8v10h-6v-6H9v6H3z",
+    tayyor: "M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.2 14.6-4.3-4.3 1.6-1.6 2.7 2.7 5.6-5.6 1.6 1.6z",
     make: "M4 5h12a2 2 0 0 1 2 2v1.5l3-2v11l-3-2V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm4 3v8l6-4z",
     learn: "M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17l7 4 7-4v-3.8L12 17z",
     lessons: "M4 4h16v12H4zm6 3v6l5-3zM8 19h8v2H8z",
@@ -50,15 +51,15 @@ function App() {
     else go(route === "recap" || route === "lessons" ? "learn" : "home");
   };
   const tab = TAB_OF[route];
-  const nav = [["home", "Bosh sahifa", "Bosh sahifa"], ["make", "Multfilm yasash", "Yasash"], ["learn", "Darslar va kazuslar", "Darslar"], ["profile", "Profil", "Profil"]];
-  const side = [["home", "Bosh sahifa"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["roadmap", "Huquqlar yo'l xaritasi"], ["savol", "Anonim savol"], ["profile", "Profil"]];
+  const nav = [["home", "Bosh sahifa", "Bosh"], ["tayyor", "Tayyorgarlik", "Tayyorlik"], ["make", "Multfilm yasash", "Yasash"], ["learn", "Darslar va kazuslar", "Darslar"], ["profile", "Profil", "Profil"]];
+  const side = [["home", "Bosh sahifa"], ["tayyor", "Tayyorgarlik"], ["make", "Multfilm yasash"], ["learn", "Darslar va kazuslar"], ["lessons", "Video darslar"], ["roadmap", "Huquqlar yo'l xaritasi"], ["savol", "Anonim savol"], ["profile", "Profil"]];
   const cyr = store.settings.alphabet === "cyr";
 
   return (
     <div className="app">
       <LawBackground />
       <aside className="sidebar" aria-label="Bo'limlar">
-        <a className="logo" href="#home" aria-label="OsonQonun bosh sahifa"><LogoMark /><span className="notr">Oson<b>Qonun</b></span></a>
+        <a className="logo" href="#home" aria-label="TayyorMi? bosh sahifa"><LogoMark /><span className="notr">Tayyor<b>Mi?</b></span></a>
         <p className="side-label">Xizmatlar</p>
         <nav className="side-nav">
           {side.map(([k, label]) => (
@@ -74,8 +75,8 @@ function App() {
 
       <div className="content">
         <header className="topbar">
-          <a className="mob-logo" href="#home" aria-label="OsonQonun bosh sahifa"><LogoMark size={38} /><span className="notr">Oson<b>Qonun</b></span></a>
-          <div className="portal-title">Huquqiy ta'lim va targ'ibot<br />interaktiv platformasi</div>
+          <a className="mob-logo" href="#home" aria-label="TayyorMi? bosh sahifa"><LogoMark size={38} /><span className="notr">Tayyor<b>Mi?</b></span></a>
+          <div className="portal-title">Kursantlar uchun nazoratga tayyorgarlik<br />va huquqiy video-ta'lim platformasi</div>
           <div className="top-actions">
             <button className="round-act" onClick={() => setSetting("alphabet", cyr ? "lat" : "cyr")} aria-label="Alifboni almashtirish" title="Alifboni almashtirish">
               <i className="ra-ico notr" aria-hidden="true">{cyr ? "Кир" : "Lot"}</i>
@@ -112,6 +113,7 @@ function App() {
           )}
           {route === "roadmap" && <RightsRoadmap />}
           {route === "home" && <HomePage go={go} />}
+          {route === "tayyor" && <TayyorPage go={go} />}
           {tab === "make" && <MakePage initialMode={route === "savol" ? "savol" : undefined} />}
           {tab === "learn" && <LearnPage sub={route} go={go} />}
           {route === "profile" && <ProfilePage />}
@@ -120,12 +122,12 @@ function App() {
         <footer className="site-foot">
           <div className="foot-grid">
             <div>
-              <div className="foot-logo notr">Oson<b>Qonun</b></div>
-              <p>Qonunlarni multfilm orqali tushuntiruvchi huquqiy ta'lim platformasi. Lex hackatoni, 2-yo'nalish: huquqiy ta'lim va targ'ibot.</p>
+              <div className="foot-logo notr">Tayyor<b>Mi?</b></div>
+              <p>Kursantlar uchun nazoratga tayyorgarlik platformasi: test, kazus, prognoz va xatolar daftari. Video darslar «OsonQonun» moduli asosida. Ta'lim hakatoni.</p>
             </div>
             <div>
               <h3>Bo'limlar</h3>
-              <a href="#make">Multfilm yasash</a><a href="#learn">Darslar va kazuslar</a><a href="#roadmap">Huquqlar yo'l xaritasi</a>
+              <a href="#tayyor">Tayyorgarlik</a><a href="#make">Multfilm yasash</a><a href="#learn">Darslar va kazuslar</a><a href="#roadmap">Huquqlar yo'l xaritasi</a>
             </div>
             <div>
               <h3>Manbalar</h3>

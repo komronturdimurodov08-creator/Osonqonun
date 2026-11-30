@@ -20,6 +20,12 @@ const defaultState = {
   threshold: 70,        // o'qituvchi belgilagan o'tish foizi
   saved: [],            // offline saqlangan ssenariylar
   externalVideos: {},   // scriptId -> { url, provider } — NotebookLM/YouTube batafsil videolari
+  exams: [],            // TayyorMi?: o'qituvchi kiritgan nazoratlar { id, name, date, upto }
+  examId: null, uptoSel: {},
+  answers: {},          // savolId -> { c, w, last, t } — barcha javoblar (dars testi, mashq, sinov)
+  mistakes: {},         // savolId -> { stage, due } — xatolar daftari (1-3-7 kun)
+  trials: [],           // sinov nazorati urinishlari
+  trialCount: 10, trialMin: 1,
   settings: { alphabet: "lat", bigFont: false, contrast: false, voice: true, voiceEngine: "auto", maleVoice: "", femaleVoice: "" }
 };
 const Store = (() => {
